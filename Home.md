@@ -133,4 +133,4 @@ _Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y 
 
 ***
 
-_Dernière mise à jour : [date]_
+_Dernière mise à jour : [09-11-2025]_
