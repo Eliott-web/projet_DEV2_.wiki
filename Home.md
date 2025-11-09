@@ -1,4 +1,4 @@
-# # Page principale du projet
+# Page principale du projet
 
 _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de manière adéquate._
 
