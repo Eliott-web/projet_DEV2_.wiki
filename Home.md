@@ -6,7 +6,8 @@ _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de m
 
 ## Infos
 
-## Membres du groupe
+
+****Membres du groupe
 
     Étudiant 1 — Eliott Sauvenière
     Étudiant 2 — Noah Ketels
@@ -16,6 +17,7 @@ _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de m
 Sujet du groupe
 
     Décrire brièvement le sujet du projet.
+***
 
 Validations individuelles
 
