@@ -22,10 +22,10 @@ _Nous voulons créer un jeu de plateau farfelu avec un rythme très rapide, pend
 
 ## Validations individuelles
 
-* [Validation Étudiant 1 – Eliott Sauvenière]()
-* [Validation Étudiant 2 – Noah Ketels]()
-* [Validation Étudiant 3 – Rayan Kinet]()
-* [Validation Étudiant 4 – Emilien Henskens]()
+* [Validation Étudiant 1 – Eliott Sauvenière](https://github.com/Eliott-web/projet_DEV2_.wiki.git)
+* [Validation Étudiant 2 – Noah Ketels](https://github.com/Eliott-web/projet_DEV2_.wiki.git)
+* [Validation Étudiant 3 – Rayan Kinet](https://github.com/Eliott-web/projet_DEV2_.wiki.git)
+* [Validation Étudiant 4 – Emilien Henskens](https://github.com/Eliott-web/projet_DEV2_.wiki.git)
 
 
 ***
