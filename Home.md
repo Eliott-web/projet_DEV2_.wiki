@@ -38,7 +38,7 @@ _Nous voulons créer un jeu de plateau farfelu avec un rythme très rapide, pend
 
 _Exprime un besoin client de manière claire et précise._
 
-[Lien vers le cahier des charges]
+[Lien vers le cahier des charges]()
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 
