@@ -5,7 +5,6 @@ _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de m
 *******
 
 ## Infos
-***
 
 ## Membres du groupe
 
