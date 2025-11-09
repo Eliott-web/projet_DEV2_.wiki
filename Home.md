@@ -43,6 +43,7 @@ _Exprime un besoin client de manière claire et précise._
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 
 _Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation._
+
 [Échange avec le bot](https://chatgpt.com/share/69048392-f4bc-8008-8f0f-b57c80b21770)
 
 
