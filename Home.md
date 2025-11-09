@@ -14,9 +14,10 @@ _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de m
     Étudiant 3 — Rayan Kinet
     Étudiant 4 — Emilien Henskens
 
-Sujet du groupe
+**Sujet du groupe**
 
-    Décrire brièvement le sujet du projet.
+_Nous voulons créer un jeu de plateau farfelu avec un rythme très rapide, pendant la partie des évènements imprévisibles (comme des règles qui changent ou même le contrôleurs,...)_
+    
 ***
 
 Validations individuelles
