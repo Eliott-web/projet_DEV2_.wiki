@@ -9,11 +9,9 @@ _Kinet, Rayan_
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-
-_Quelles parties du cahier des charges avez-vous rédigées ?_
-_Les avez-vous relues, complétées et corrigées ?_
-_(Contenu et qualité suffisants.)_
-
+j'ai donnée la majorité des idée et règles du jeu, le concept on l'a décidé ensemble.
+***
+oui je l'ai relue et on n'a tous mis en propre 
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -22,15 +20,13 @@ _(Contenu et qualité suffisants.)_
 
 _À quelles parties du diagramme de classes avez-vous collaboré ?_
 _(Contenu et qualité suffisants.)_
-
+je n'ai pas fait l'UML, c'est Noah qui à tout compléter et on a participer à la relecture.
 ***
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-
-_Principes orienté-objet : définir, instancier et utiliser._
-_→ Ajouter le lien GitHub correspondant._
+ j'ai réaliser un système de stockage rules() pour nos règles, on peut ajouter ou supprimer une règle, je n'ai pas encore fait tout le système de règle mais j'ai déjà fait le stockage.
 
 ### 4. Séance 2 — @property
 
