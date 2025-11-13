@@ -10,9 +10,7 @@ _Sauvenière, Eliott_
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-_Quelles parties du cahier des charges avez-vous rédigées ?_
-_Les avez-vous relues, complétées et corrigées ?_
-_(Contenu et qualité suffisants.)_
+J'ai donné des idées pour la majorité des règles, le style du jeu, les mini-jeux et l'idée des points
 
 ***
 
@@ -20,8 +18,7 @@ _(Contenu et qualité suffisants.)_
 
 ### 2. Séance 1 — Diagramme UML
 
-_À quelles parties du diagramme de classes avez-vous collaboré ?_
-_(Contenu et qualité suffisants.)_
+Je n'ai pas fait la partie UML c'est Noah qui l'a fait seul.
 
 ***
 
@@ -29,13 +26,11 @@ _(Contenu et qualité suffisants.)_
 
 ### 3. Séance 1 — Base OO
 
-_Principes orienté-objet : définir, instancier et utiliser._
-_→ Ajouter le lien GitHub correspondant._
+On utilise des utils, des fonctions avec des noms en camelcase et une bonne organisation du code.
 
 ### 4. Séance 2 — @property
 
-_@property : utilisation des getters et setters._
-_→ Ajouter le lien GitHub correspondant._
+Pour le moment j'en ai pas utilisé.
 
 ### 5. Séance 2 — Containers
 
