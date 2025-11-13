@@ -10,9 +10,7 @@ _Ketels, Noah_
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-_Quelles parties du cahier des charges avez-vous rédigées ?_
-_Les avez-vous relues, complétées et corrigées ?_
-_(Contenu et qualité suffisants.)_
+- Système de règles et de pion
 
 ***
 
@@ -20,8 +18,7 @@ _(Contenu et qualité suffisants.)_
 
 ### 2. Séance 1 — Diagramme UML
 
-_À quelles parties du diagramme de classes avez-vous collaboré ?_
-_(Contenu et qualité suffisants.)_
+J'ai tout fait.
 
 ***
 
@@ -29,8 +26,7 @@ _(Contenu et qualité suffisants.)_
 
 ### 3. Séance 1 — Base OO
 
-_Principes orienté-objet : définir, instancier et utiliser._
-_→ Ajouter le lien GitHub correspondant._
+J'ai fait pleins de utils dans mon code, ainsi que pleins de commentaires, afin de garder mes systèmes utilisables et lisibles pour tout le monde.
 
 ### 4. Séance 2 — @property
 
