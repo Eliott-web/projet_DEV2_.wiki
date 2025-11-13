@@ -10,7 +10,8 @@ _Sauvenière, Eliott_
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-J'ai donné des idées pour la majorité des règles, le style du jeu, les mini-jeux et l'idée des points
+J'ai donné des idées pour la majorité des règles, le style du jeu, les mini-jeux et l'idée des points. 
+J'ai relu le cahier des charges et nous l'avons mit au propre sur le github
 
 ***
 
