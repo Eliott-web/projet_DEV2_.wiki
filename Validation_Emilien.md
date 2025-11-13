@@ -14,6 +14,8 @@ _Quelles parties du cahier des charges avez-vous rédigées ?_
 _Les avez-vous relues, complétées et corrigées ?_
 _(Contenu et qualité suffisants.)_
 
+Nous avons fais le cahier des charges en groupe durant un appel teams. Nous nous sommes questionner sur les idées du projet et l'ordre de priorité des tâches à se repartir. 
+
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -22,6 +24,7 @@ _(Contenu et qualité suffisants.)_
 
 _À quelles parties du diagramme de classes avez-vous collaboré ?_
 _(Contenu et qualité suffisants.)_
+Je n'ai pas participé à la création de l'UML. Noah s'est occupé de le faire et nous avons participer à la relecture.
 
 ***
 
@@ -31,6 +34,8 @@ _(Contenu et qualité suffisants.)_
 
 _Principes orienté-objet : définir, instancier et utiliser._
 _→ Ajouter le lien GitHub correspondant._
+
+J'ai réaliser la base des items (). J'ai créer un template qui servira pour stocker les futurs items du jeu. Je vais implémenter le système de stockage d'item dans le pion du jeu. Lorsque le pion va être créé son inventaire sera vide et il pourra stocker des objets. 
 
 ### 4. Séance 2 — @property
 
