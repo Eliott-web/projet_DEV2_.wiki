@@ -35,7 +35,7 @@ Je n'ai pas participé à la création de l'UML. Noah s'est occupé de le faire 
 _Principes orienté-objet : définir, instancier et utiliser._
 _→ Ajouter le lien GitHub correspondant._
 
-J'ai réaliser la base des items (). J'ai créer un template qui servira pour stocker les futurs items du jeu. Je vais implémenter le système de stockage d'item dans le pion du jeu. Lorsque le pion va être créé son inventaire sera vide et il pourra stocker des objets. 
+J'ai réaliser la base des items (https://github.com/Eliott-web/projet_DEV2_/blob/main/main/item/item.py). J'ai créer un template qui servira pour stocker les futurs items du jeu. Je vais implémenter le système de stockage d'item dans le pion du jeu. Lorsque le pion va être créé son inventaire sera vide et il pourra stocker des objets. 
 
 ### 4. Séance 2 — @property
 
