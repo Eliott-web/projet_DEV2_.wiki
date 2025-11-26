@@ -19,7 +19,7 @@ J'ai relu le cahier des charges et nous l'avons mit au propre sur le github
 
 ### 2. Séance 1 — Diagramme UML
 
-Je n'ai pas fait la partie UML c'est Noah qui l'a fait seul.
+Je n’ai pas fait la partie UML, Noah s’en est occupé, mais j’ai tout de même relu pour lui confirmer que cela correspondait à ce que j’imaginais.
 
 ***
 
