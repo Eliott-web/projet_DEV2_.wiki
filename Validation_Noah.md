@@ -31,17 +31,20 @@ J'ai fait pleins de utils dans mon code, ainsi que pleins de commentaires, afin 
 ### 4. Séance 2 — @property
 
 _@property : utilisation des getters et setters._
-_→ Ajouter le lien GitHub correspondant._
+
+[Ici !](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/plateau/pion/pion.py#L35C4-L35C14)
 
 ### 5. Séance 2 — Containers
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
-_→ Ajouter le lien GitHub correspondant._
+
+Pour l'instant, je n'ai pas utilisé
 
 ### 6. Séance 2 — Exception
 
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
-_→ Ajouter le lien GitHub correspondant._
+
+Pour l'instant je n'ai pas utilisé.
 
 ### 7. Séance 2 — Avancé
 
@@ -52,7 +55,8 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * fonctions lambda
 * générateurs (hors property)
 * décorateurs
-* → Ajouter trois liens GitHub correspondant.
+
+Je n'ai pas utilisé.
 
 ## Valider le code produit
 
