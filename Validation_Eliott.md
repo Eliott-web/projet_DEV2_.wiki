@@ -31,7 +31,7 @@ On utilise des utils, des fonctions avec des noms en camelcase et une bonne orga
 
 ### 4. Séance 2 — @property
 
-Pour le moment j'en ai pas utilisé.
+[Voici mon property dans mon code score.py](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/score/score.py#L14)
 
 ### 5. Séance 2 — Containers
 
