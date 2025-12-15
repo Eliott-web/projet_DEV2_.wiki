@@ -134,4 +134,4 @@ Le moteur de jeu et le moteur graphique permettent de réaliser des mini jeux bi
 
 ***
 
-_Dernière mise à jour : [date]_15-12-25
+_Dernière mise à jour : [15-12-25]_
