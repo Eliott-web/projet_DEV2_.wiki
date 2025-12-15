@@ -10,8 +10,7 @@ _Sauvenière, Eliott_
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-J'ai donné des idées pour la majorité des règles, le style du jeu, les mini-jeux et l'idée des points. 
-J'ai relu le cahier des charges et nous l'avons mit au propre sur le github
+J’ai contribué au projet à plusieurs niveaux : j’ai conçu et implémenté le système de score, développé le mini-jeu du parking, et réalisé une partie de la modélisation UML. J’ai également proposé l’idée de créer un jeu de plateau, imaginé certaines règles de fonctionnement du jeu, créé et structuré le dépôt GitHub contenant toutes les pages du projet, et mis en place le système de dés servant à gérer les mécaniques aléatoires du jeu.
 
 ***
 
@@ -19,7 +18,7 @@ J'ai relu le cahier des charges et nous l'avons mit au propre sur le github
 
 ### 2. Séance 1 — Diagramme UML
 
-Je n’ai pas fait la partie UML, Noah s’en est occupé, mais j’ai tout de même relu pour lui confirmer que cela correspondait à ce que j’imaginais.
+J’ai contribué à la création de l’UML en modélisant les parties liées au système de dés, au système de score, au mini-jeu et à une partie des contrôles.
 
 ***
 
@@ -31,17 +30,44 @@ On utilise des utils, des fonctions avec des noms en camelcase et une bonne orga
 
 ### 4. Séance 2 — @property
 
+```python
+@property
+    def joueur(self):
+        return self._joueur
+```
+
 [Voici mon property dans mon code score.py](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/score/score.py#L14)
 
 ### 5. Séance 2 — Containers
 
-_Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
-_→ Ajouter le lien GitHub correspondant._
+```python
+        self._obstacles = [
+            (2, 0),
+            (2, 1),
+            (3, 2),
+            (4, 3)
+        ]
+```
+
+[garage.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/game_manager/mini_game/jeux/garage.py)
 
 ### 6. Séance 2 — Exception
 
-_Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
-_→ Ajouter le lien GitHub correspondant._
+```python
+def on_press(self, key):
+        try:
+            if key.char == 'q':      # gauche
+                self.left_pressed()
+            if key.char == 'd':      # droite
+                self.right_pressed()
+            if key.char == 's':      # bas
+                self.down_pressed()
+            if key.char == 'z':      # haut
+                self.up_pressed()
+        except AttributeError:
+            # Ignore les touches spéciales (shift, ctrl, etc.)
+            pass
+```
 
 ### 7. Séance 2 — Avancé
 
@@ -58,9 +84,22 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-_Deux spécifications bien rédigées._
-_Deux tests unitaires pertinents._
-_→ Ajouter le lien GitHub correspondant._
+Mes 2 test sont dans le même fichier
+
+Le premier est le test pour tester le score :
+```python
+joueur1 = Score("Eliott")
+```
+
+Le deuxième est pour essayer le code console du jeu voiture :
+```python
+car = MiniGameGarage()
+print(car)
+
+car.start()
+```
+
+Lien du fichier test : [test.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/copy/main%20avant%20console/test.py)
 
 ***
 
@@ -70,12 +109,21 @@ _→ Ajouter le lien GitHub correspondant._
 
 _Expliquer votre apport dans le projet :_
 
-* en pratique
-* dans l’organisation
+#### En pratique
+* J'ai créé le code du mini-jeu garage.py
+* J'ai créé le principe de score
+* J'ai créé le dès pour pouvoir faire avancer le pion aléatoirement
+
+#### Dans l’organisation
+* J'ai fait la conception de tout le Github
+* J'ai participé à la création de la majorité des règles
+
 
 ### 10. Séance 3 — Git
 
 _Expliquer votre usage de Git :_
+
+J'ai créer les pages du Wiki, j'ai créé le fichier copy
 
 * format de noms de commits
 * nombre de commits
