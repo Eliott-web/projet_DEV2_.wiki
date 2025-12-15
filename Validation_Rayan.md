@@ -36,14 +36,8 @@ je n'ai pas eu besoin d'utiliser des getters et des setters
 ### 5. Séance 2 — Containers
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
+main/rules/rule_list.py
 ```python
-
-import os
-import importlib.util
-from pathlib import Path
-import random
-from main.rules.rule import Rule
-
 list_rules = []
 ```
 
