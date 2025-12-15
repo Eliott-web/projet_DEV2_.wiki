@@ -24,7 +24,9 @@ Nous avons fais le cahier des charges en groupe durant un appel teams. Nous nous
 
 _À quelles parties du diagramme de classes avez-vous collaboré ?_
 _(Contenu et qualité suffisants.)_
-Je n'ai pas participé à la création de l'UML. Noah s'est occupé de le faire et nous avons participer à la relecture.
+
+J'ai réalisé la partie concernant le pion, le stockage d'item et la création des items utilisable en jeu ainsi que le magasin qui sert à acheter les objets. 
+(https://app.diagrams.net/)
 
 ***
 
