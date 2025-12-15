@@ -10,7 +10,7 @@ _Ketels, Noah_
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-- Système de règles et de pion
+- Création de la class pion, path, [Plateau](https://github.com/Eliott-web/projet_DEV2_/blob/dec9b15fd5b2987e4bde9be3e32a55f96fb12529/main/plateau/plateau.py#L1)
 
 ***
 
