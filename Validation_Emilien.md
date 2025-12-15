@@ -37,7 +37,7 @@ J'ai réalisé la partie concernant le pion, le stockage d'item et la création 
 _Principes orienté-objet : définir, instancier et utiliser._
 _→ Ajouter le lien GitHub correspondant._
 
-J'ai réaliser la base des items (https://github.com/Eliott-web/projet_DEV2_/blob/main/main/item/item.py). J'ai créer un template qui servira pour stocker les futurs items du jeu. Je vais implémenter le système de stockage d'item dans le pion du jeu. Lorsque le pion va être créé son inventaire sera vide et il pourra stocker des objets. 
+J'ai réaliser les items du jeu. J'ai défini une classe de base Item et des classes enfants Gomme et RedBull ceci ce trouve dans le répertoire https://github.com/Eliott-web/projet_DEV2_/blob/main/main/item/ .
 
 ### 4. Séance 2 — @property
 
@@ -48,6 +48,10 @@ _→ Ajouter le lien GitHub correspondant._
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 _→ Ajouter le lien GitHub correspondant._
+
+J'ai utiliser la création de listes dans le but de créer l'inventaire du pion. 
+(https://github.com/Eliott-web/projet_DEV2_/blob/main/main/plateau/pion/pion.py)
+
 
 ### 6. Séance 2 — Exception
 
@@ -73,6 +77,8 @@ _Deux spécifications bien rédigées._
 _Deux tests unitaires pertinents._
 _→ Ajouter le lien GitHub correspondant._
 
+J'ai malencontreusement supprimé le répertoire de tests qui permettait de vérifier l'ajout correcte des items. Je pensais "polluer" l'espace de travail je n'ai donc pas préférer le laisser dans le projet.  
+
 ***
 
 ## Comprendre et participer à l’organisation d’un projet informatique
@@ -81,45 +87,16 @@ _→ Ajouter le lien GitHub correspondant._
 
 _Expliquer votre apport dans le projet :_
 
-* en pratique
-* dans l’organisation
+Je me suis concentré sur toute la gestion des objets du jeu. D'abord, j'ai créé le système qui permet de générer les items et de définir ce qu'ils font concrètement (leurs bonus ou malus). Ensuite, j'ai dû créer un système d'inventaire individuel pour que le pion puisse porter ses propres équipements. Enfin, j'ai relié tout cela au magasin en programmant la fonctionnalité d'achat, ce qui permet aux joueurs de remplir leur inventaire en échange de points.
 
 ### 10. Séance 3 — Git
 
 _Expliquer votre usage de Git :_
 
-* format de noms de commits
-* nombre de commits
-* utilisation de branches
-* autres éléments pertinents
+J'ai respecté l'arborescence définie avec le groupe. Je n'ai partagé mon code qu'une fois fonctionnel, en prenant soin de commenter les parties complexes pour en faciliter la compréhension.
 
 ***
 
-## Bonus
 
-_Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
-
-* Quantité de travail exceptionnelle
-* Qualité du travail remarquable
-* Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante → ajouter lien GitHub
-* Explications claires et structurées
-* Description sous forme de User Story
-
-#### _Exemples supplémentaires possibles :_
-
-* Application communiquant via des sockets
-* Application exploitant une base de données
-* Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
-* Programmation concurrente
-* Packaging complet d’une application (exécutable autonome)
-* Mise en place d’un système de logs adéquat
-* Workflow collaboratif Git (branches parallèles)
-* Automatisation d’étapes DevOps (CI/CD)
-* Pipeline avec GitHub Actions
-* Script automatisant des tâches système
-* ...
-
-***
 
 _Dernière mise à jour : [date]_
