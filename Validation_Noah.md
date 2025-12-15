@@ -92,6 +92,7 @@ _Expliquer votre apport dans le projet :_
 * Système d'entité, y a une class entité qui est également à la base de beaucoup de mini jeu, elles possède des attributs comme une gravité et pleins d'autres fonctions utilitaires qui permet de les faire bouger dans tout les sens. On peut aussi leur attribuer une image, en fonction de leur mouvements, l'image va être modifier, par exemple si l'entité va vers le haut, l'image va s'incliner vers le haut, si l'entité va vers l'arrière, l'image va se retourner...
 * J'ai également fait la base pour les mini-jeux, à l'aide d'un class abstraites avec plusieurs fonctions qui doivent être Override par les class enfants, comme la condition de victoire, un système de loop, avec un taux de rafraichissement qu'on peut modifier etc... En combinant ça avec des entités, on a un mini jeu fonctionnel.
 * Le menu principale avec le plateau a, en partie, été fait par moi même à l'aide de tout les systèmes mentionnés en haut et de ceux des autres membres de l'équipe.
+* Le système de contrôles en mode Interface a également été fait par moi, c'est une class abstraite dans le but de faire des classes enfants pour les différents types de contrôles dont une aurait besoin pour les mini jeux. Dans les classes enfants, j'ai fait le type de contrôle avec la bar d'espace.
 
 # * dans l’organisation
 
