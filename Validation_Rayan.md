@@ -31,12 +31,21 @@ je n'ai pas fait l'UML, c'est Noah qui à tout compléter et on a participer à 
 ### 4. Séance 2 — @property
 
 _@property : utilisation des getters et setters._
-_→ Ajouter le lien GitHub correspondant._
+je n'ai pas eu besoin d'utiliser des getters et des setters
 
 ### 5. Séance 2 — Containers
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
-_→ Ajouter le lien GitHub correspondant._
+```python
+
+import os
+import importlib.util
+from pathlib import Path
+import random
+from main.rules.rule import Rule
+
+list_rules = []
+```
 
 ### 6. Séance 2 — Exception
 
