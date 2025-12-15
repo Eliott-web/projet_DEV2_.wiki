@@ -89,7 +89,9 @@ _Expliquer votre apport dans le projet :_
 
 * J'ai fait le système de plateau dynamique (il peut contenir plusieurs chemins et pion)
 * Le système d'affichage et widgets, en gros j'ai fait un class ImageWidget où on peut attribuer une texture ainsi qu'un position et une taille et ça va s'afficher un temps réel. C'est littéralement un moteur graphique. (Toutes les textures sont dans /assets)
-* Système d'entité, y a une class entité qui est également à la base de beaucoup de mini jeu, elles possède des attributs comme une gravité et pleins d'autres fonctions utilitaires qui permet de les faire bouger dans tout les sens. On peut aussi leur attribuer une image, en fonction de leur mouvements, l'image va être modifier, par exemple si l'entité va vers le haut, l'image va s'incliner vers le haut, si l'entité va vers l'arrière, l'image va se retourner.
+* Système d'entité, y a une class entité qui est également à la base de beaucoup de mini jeu, elles possède des attributs comme une gravité et pleins d'autres fonctions utilitaires qui permet de les faire bouger dans tout les sens. On peut aussi leur attribuer une image, en fonction de leur mouvements, l'image va être modifier, par exemple si l'entité va vers le haut, l'image va s'incliner vers le haut, si l'entité va vers l'arrière, l'image va se retourner...
+* J'ai également fait la base pour les mini-jeux, à l'aide d'un class abstraites avec plusieurs fonctions qui doivent être Override par les class enfants, comme la condition de victoire, un système de loop, avec un taux de rafraichissement qu'on peut modifier etc... En combinant ça avec des entités, on a un mini jeu fonctionnel.
+* Le menu principale avec le plateau a, en partie, été fait par moi même à l'aide de tout les systèmes mentionnés en haut et de ceux des autres membres de l'équipe.
 
 # * dans l’organisation
 
