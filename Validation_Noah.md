@@ -85,7 +85,7 @@ J'ai créé des fichiers en dehors du dossier Main, afin de pouvoir tester le mi
 
 _Expliquer votre apport dans le projet :_
 
-# * en pratique :
+* # en pratique :
 
 * J'ai fait le système de plateau dynamique (il peut contenir plusieurs chemins et pion)
  [Plateau](https://github.com/Eliott-web/projet_DEV2_/blob/dec9b15fd5b2987e4bde9be3e32a55f96fb12529/main/plateau/plateau.py#L1)
@@ -99,7 +99,7 @@ _Expliquer votre apport dans le projet :_
 
 * Le système de contrôles en mode Interface a également été fait par moi, c'est une class abstraite dans le but de faire des classes enfants pour les différents types de contrôles dont une aurait besoin pour les mini jeux. Dans les classes enfants, j'ai fait le type de contrôle avec la barre d'espace. [Control getter](https://github.com/Eliott-web/projet_DEV2_/blob/dec9b15fd5b2987e4bde9be3e32a55f96fb12529/main/game_manager/mini_game/controls/controls_getter.py#L3) [ControlTypeSpace](https://github.com/Eliott-web/projet_DEV2_/blob/dec9b15fd5b2987e4bde9be3e32a55f96fb12529/main/game_manager/mini_game/controls/control_type_space.py#L4)
 
-# * dans l’organisation
+* # dans l’organisation
 
 ### 10. Séance 3 — Git
 
