@@ -24,7 +24,12 @@ Ajout de système dans le plateau, pour stocker un pion et des chemins, j'ai ég
 
 ### 2. Séance 1 — Diagramme UML
 
-J'ai tout fait.
+* J'ai fait la partie entité et ses sous classes.
+* Les class pour les coordonnés.
+* La partie sur le plateau, les chemins etc...
+* Une partie des contrôles (space et ControleType)
+* La partie du GUIWidget et ses enfants.
+* Et MiniGame
 
 ***
 
@@ -32,19 +37,21 @@ J'ai tout fait.
 
 ### 3. Séance 1 — Base OO
 
-J'ai fait pleins de utils dans mon code, ainsi que pleins de commentaires, afin de garder mes systèmes utilisables et lisibles pour tout le monde.
+J'ai fait pleins de utils dans mon code, tout mes fichiers et les fichiers des autres membres du groupes. Ainsi que pleins de commentaires, afin de garder mes systèmes utilisables et lisibles pour tout le monde.
 
 ### 4. Séance 2 — @property
 
 _@property : utilisation des getters et setters._
 
-[Ici !](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/plateau/pion/pion.py#L35C4-L35C14)
+Toutes les classes rattaché au plateau, en est équipé. (Pion,Plateau,Path...)
+
+[Un exemple juste ici.](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/plateau/pion/pion.py#L35C4-L35C14)
 
 ### 5. Séance 2 — Containers
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
-Pour l'instant, je n'ai pas utilisé
+Pour l'instant, je n'ai pas utilisé mais c'est prévu pour les futures fonctions du projet (Menu principale, liste de Mini jeu...)
 
 ### 6. Séance 2 — Exception
 
@@ -68,9 +75,7 @@ Je n'ai pas utilisé.
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-_Deux spécifications bien rédigées._
-_Deux tests unitaires pertinents._
-_→ Ajouter le lien GitHub correspondant._
+J'ai créé des fichiers en dehors du dossier Main, afin de pouvoir tester le mini jeu super mario, ainsi que l'interface et le jeu en lui même. (J'ai du les supprimer pour la propreté...)
 
 ***
 
@@ -80,8 +85,13 @@ _→ Ajouter le lien GitHub correspondant._
 
 _Expliquer votre apport dans le projet :_
 
-* en pratique
-* dans l’organisation
+# * en pratique :
+
+* J'ai fait le système de plateau dynamique (il peut contenir plusieurs chemins et pion)
+* Le système d'affichage et widgets, en gros j'ai fait un class ImageWidget où on peut attribuer une texture ainsi qu'un position et une taille et ça va s'afficher un temps réel. C'est littéralement un moteur graphique. (Toutes les textures sont dans /assets)
+* Système d'entité, y a une class entité qui est également à la base de beaucoup de mini jeu, elles possède des attributs comme une gravité et pleins d'autres fonctions utilitaires qui permet de les faire bouger dans tout les sens. On peut aussi leur attribuer une image, en fonction de leur mouvements, l'image va être modifier, par exemple si l'entité va vers le haut, l'image va s'incliner vers le haut, si l'entité va vers l'arrière, l'image va se retourner.
+
+# * dans l’organisation
 
 ### 10. Séance 3 — Git
 
