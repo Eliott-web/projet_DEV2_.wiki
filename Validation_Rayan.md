@@ -20,7 +20,8 @@ oui je l'ai relue et on n'a tous mis en propre
 
 _À quelles parties du diagramme de classes avez-vous collaboré ?_
 _(Contenu et qualité suffisants.)_
-je n'ai pas fait l'UML, c'est Noah qui à tout compléter et on a participer à la relecture.
+
+J’ai fait le système de règles, leur stockage, la classe de base des règles, ainsi que la gestion de l’ajout et de la suppression des règles pendant le jeu.
 ***
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
@@ -92,9 +93,9 @@ main/rules/rule_list.py
 
 _Deux spécifications bien rédigées._
 _Deux tests unitaires pertinents._
-
+[test_turbo](https://github.com/Eliott-web/projet_DEV2_/commit/8ef7dce14f911b6b88d7f69343a59b54fcb2469c#diff-f5b0a23597258eab514fc6711c8dae8b0833aa47a7bb15cea48e55904f1f4ed4)
 ```python
-@@ -0,0 +1,17 @@
+
 from main.rules.rules_def.Turbo_tchikita import TurBo
 from main.plateau.die.die import lancer_de
 
@@ -113,7 +114,26 @@ print("Valeur du dé avec Turbo :", valeur_turbo)
 valeur_apres_removal = regle.on_remove()
 print("Valeur du dé après désactivation :", valeur_apres_removal)
 ```
+test_scoreX2 :
+[test_scoreX2](https://github.com/Eliott-web/projet_DEV2_/commit/8ef7dce14f911b6b88d7f69343a59b54fcb2469c#diff-c84c6dbecefcd4105fd9e208823bf99248410b62cc916c8ec1dd967b2e23328cR1-R7)
 
+``` python
+from main.score.score import Score
+from main.rules.rules_def.scorex2 import score2x # adapte le chemin selon ton projet
+
+# Valeur de départ
+Score.baseAddPoints = 10
+print("Avant la règle :", Score.baseAddPoints)
+
+# Crée l'instance de Score2x
+regle = score2x()
+
+# Exécute la règle
+regle.on_add()
+
+# Vérifie que le score a bien été doublé
+print("Après exécution de Score x2 :", Score.baseAddPoints)
+```
 ***
 
 ## Comprendre et participer à l’organisation d’un projet informatique
@@ -122,17 +142,19 @@ print("Valeur du dé après désactivation :", valeur_apres_removal)
 
 _Expliquer votre apport dans le projet :_
 
-* en pratique
-* dans l’organisation
+* dans la pratique :
+
+j'ai fait tous le système de règle, le stockage et ainsi que les règles
+ 
+* dans l’organisation :
+
+J’ai dû collaborer à plusieurs reprises avec les autres personnes de l’équipe afin de faire fonctionner les règles et le système de règles, pour qu’ils se lancent correctement après les mini-jeux et que mes règles interagissent correctement avec leur code.
 
 ### 10. Séance 3 — Git
 
 _Expliquer votre usage de Git :_
 
-* format de noms de commits
-* nombre de commits
-* utilisation de branches
-* autres éléments pertinents
+J’ai fait plusieurs commits : j’en ai réalisé 18, et chaque commit regroupait plusieurs morceaux de code et fichiers.
 
 ***
 
