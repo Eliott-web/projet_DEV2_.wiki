@@ -99,16 +99,15 @@ _Expliquer votre apport dans le projet :_
 
 * Le système de contrôles en mode Interface a également été fait par moi, c'est une class abstraite dans le but de faire des classes enfants pour les différents types de contrôles dont une aurait besoin pour les mini jeux. Dans les classes enfants, j'ai fait le type de contrôle avec la barre d'espace. [Control getter](https://github.com/Eliott-web/projet_DEV2_/blob/dec9b15fd5b2987e4bde9be3e32a55f96fb12529/main/game_manager/mini_game/controls/controls_getter.py#L3) [ControlTypeSpace](https://github.com/Eliott-web/projet_DEV2_/blob/dec9b15fd5b2987e4bde9be3e32a55f96fb12529/main/game_manager/mini_game/controls/control_type_space.py#L4)
 
-* # dans l’organisation
+* # dans l’organisation: 
+
+* J'ai insisté auprès de mes camarades afin que chacun fasse un fichier utils pour chacun des systèmes. J'ai également aidé afin d'assigner les tâches à faire aux autres membres. Et étant donné que j'ai fait le menu principale, j'ai grandement du collaborer avec mes associés afin de permettre l'association de tout les systèmes. 
 
 ### 10. Séance 3 — Git
 
 _Expliquer votre usage de Git :_
 
-* format de noms de commits
-* nombre de commits
-* utilisation de branches
-* autres éléments pertinents
+* J'ai commit 36 fois, dans l'idéal à chaque fois que je finissais un système, je l'envoyais. Vers là fin, j'ai réglé un conflit de branches entre le travail de Rayan et Moi. Je suis toujours resté sur la branche principale
 
 ***
 
@@ -116,12 +115,8 @@ _Expliquer votre usage de Git :_
 
 _Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
 
-* Quantité de travail exceptionnelle
-* Qualité du travail remarquable
-* Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante → ajouter lien GitHub
-* Explications claires et structurées
-* Description sous forme de User Story
+* Le moteur de jeu:
+Le moteur de jeu et le moteur graphique permettent de réaliser des mini jeux bien plus complexes que ce qu'on a fait. Ca en plus avec plusieurs interfaces dynamique, rien n'est hard coded et tout est affiché en temps réel, ça m'a pris beaucoup de temps et j'en suis particulièrement fier.
 
 #### _Exemples supplémentaires possibles :_
 
@@ -139,4 +134,4 @@ _Lister et expliquer, avec liens github, les éléments valorisants, par exemple
 
 ***
 
-_Dernière mise à jour : [date]_
+_Dernière mise à jour : [date]_15-12-25
