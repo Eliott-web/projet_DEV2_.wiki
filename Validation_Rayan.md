@@ -31,12 +31,15 @@ je n'ai pas fait l'UML, c'est Noah qui à tout compléter et on a participer à 
 ### 4. Séance 2 — @property
 
 _@property : utilisation des getters et setters._
+
 je n'ai pas eu besoin d'utiliser des getters et des setters
 
 ### 5. Séance 2 — Containers
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
+
 main/rules/rule_list.py
+
 ```python
 list_rules = []
 ```
@@ -44,7 +47,9 @@ list_rules = []
 ### 6. Séance 2 — Exception
 
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
-_→ Ajouter le lien GitHub correspondant._
+
+je n'ai pas utiliser d'exeption pour mon projet
+
 
 ### 7. Séance 2 — Avancé
 
@@ -57,6 +62,30 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * décorateurs
 * → Ajouter trois liens GitHub correspondant.
 
+main/rules/rule_list.py
+```python
+
+ if not list_rules:
+        raise Exception("Aucune règle chargée. Appelle load_rules() d'abord.")
+    return random.choice(list_rules)
+
+    if last_rule is None:
+        # Premier tirage → aucune contrainte
+        rule = random.choice(list_rules)
+        last_rule = rule.__class__
+        return rule
+
+    # On filtre par classe et non par instance
+    possible_rules = [r for r in list_rules if r.__class__ is not last_rule]
+
+    # S'il n'y a plus d'autre règle (cas 1 règle)
+    if not possible_rules:
+        possible_rules = list_rules
+
+    rule = random.choice(possible_rules)
+    last_rule = rule.__class__
+    return rule
+```
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
