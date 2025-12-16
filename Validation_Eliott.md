@@ -80,9 +80,11 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * décorateurs
 * → Ajouter trois liens GitHub correspondant.
 
-####Voici mon décorateur :
+#### Voici mon décorateur :
 ```python
-
+@joueur.setter
+    def joueur(self, nouveau_nom):
+        self._joueur = verifier_nom(nouveau_nom)
 ```
 
 
