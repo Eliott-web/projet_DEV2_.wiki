@@ -132,8 +132,9 @@ _Expliquer votre apport dans le projet :_
 
 #### En pratique
 * J'ai créé le code du mini-jeu garage.py
-* J'ai créé le principe de score
-* J'ai créé le dès pour pouvoir faire avancer le pion aléatoirement
+* J'ai créé le principe de score. J'ai utilisé des utils et j'ai aussi créé un fichier pour vérifier le nom du joueur qui n'est pas utilisé pour le moment mais qui pourrait être déployer plus tard.
+* J'ai créé le dès pour pouvoir faire avancer le pion aléatoirement grâce au module random [die.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/plateau/die/die.py)
+* J'ai créé le le système de contrôle de type ZQSD [controle_type_zqsd.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/game_manager/mini_game/controls/control_type_zqsd.py)
 
 #### Dans l’organisation
 * J'ai fait la conception de tout le Github
@@ -146,8 +147,7 @@ _Expliquer votre usage de Git :_
 
 J'ai créer les pages du Wiki, j'ai créé le fichier copy
 
-* format de noms de commits
-* nombre de commits
+J'ai fait 32 commit mais c'est chaque fois des codes complètes fonctionnelle qui étaient commit
 * utilisation de branches
 * autres éléments pertinents
 
