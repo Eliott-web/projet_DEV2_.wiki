@@ -1,4 +1,4 @@
-# Validation individuelle
+# 📝Validation individuelle
 
 ***
 
@@ -10,15 +10,26 @@ _Sauvenière, Eliott_
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-J’ai contribué au projet à plusieurs niveaux : j’ai conçu et implémenté le système de score, développé le mini-jeu du parking, et réalisé une partie de la modélisation UML. J’ai également proposé l’idée de créer un jeu de plateau, imaginé certaines règles de fonctionnement du jeu, créé et structuré le dépôt GitHub contenant toutes les pages du projet, et mis en place le système de dés servant à gérer les mécaniques aléatoires du jeu.
-
+J'ai participé activement à la phase de conception. Mes contributions principales incluent :
+* **Proposition initiale :** J'ai participé à initié l'idée de développer un jeu de plateau autour de la thématique choisie.
+* **Architecture du dépôt :** J'ai créé et structuré le dépôt du **GitHub** pour organiser de manière logique toutes les ressources du projet.
+* **Implémentation de fonctionnalités clés :** 
+  * Conception et implémentation du **système de score**.
+  *Développement du **mini-jeu garage** (```garage.py```).
+  * Mise en place du **système de dés** pour gérer l'aléatoire des mouvements et des actions.
+* **Modélisation UML :** J'ai contribué à la modélisation des composants principaux (dés, score, mini-jeu et contrôles).
+ 
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
 
-J’ai contribué à la création de l’UML en modélisant les parties liées au système de dés, au système de score, au mini-jeu et à une partie des contrôles.
+J'ai modélisés le diagrammes de classe pour les composants suivants :
+* Le système de dés(```die```).
+* Le système de score.
+* Le mini-jeu parking.
+* Une partie des contrôles utilisateurs.
 
 ***
 
@@ -26,19 +37,28 @@ J’ai contribué à la création de l’UML en modélisant les parties liées a
 
 ### 3. Séance 1 — Base OO
 
-On utilise des utils, des fonctions avec des noms en camelcase et une bonne organisation du code.
+J’ai appliqué les principes de la POO en utilisant des classes, en organisant le code en modules clairs (```utils```) et en choisissant de bons noms de fonctions explicites (comme ```ajouterPoint```).
 
 ### 4. Séance 2 — @property
+J'ai utilisé le décorateur ```@property``` pour encapsuler l'accès à l'attribut ```joueur```, permettant une interface publique propre et le contrôle des modifications via un ```setter```
 
+```@property``` :
 ```python
 @property
     def joueur(self):
         return self._joueur
 ```
-
 Lien du fichier score : [score.py](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/score/score.py#L14)
 
+```setter``` **(ajouté à cette section pour la cohérence)** :
+```python
+@joueur.setter
+    def joueur(self, nouveau_nom):
+        self._joueur = verifier_nom(nouveau_nom)
+```
+
 ### 5. Séance 2 — Containers
+J’ai utilisé une **liste de tuples** pour stocker les coordonnées des obstacles dans le mini-jeu du garage, ce qui constitue une structure de données claire et optimisée pour représenter des positions fixes. (Cette fonctionnalité n’est pas implémentée dans le projet, mais pourrait l’être ultérieurement.)
 
 ```python
         self._obstacles = [
@@ -48,7 +68,6 @@ Lien du fichier score : [score.py](https://github.com/Eliott-web/projet_DEV2_/bl
             (4, 3)
         ]
 ```
-
 Lien du fichier garage : [garage.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/game_manager/mini_game/jeux/garage.py)
 
 ### 6. Séance 2 — Exception
