@@ -9,9 +9,7 @@ _Kinet, Rayan_
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-j'ai donnée la majorité des idée et règles du jeu, le concept on l'a décidé ensemble.
-***
-oui je l'ai relue et on n'a tous mis en propre 
+J’ai principalement rédigé la partie concernant les règles du jeu, notamment la création du système de règles global qui structure l’ensemble du gameplay. J’ai également proposé des idées pour des mécaniques de jeu, comme un magasin aléatoire et des règles bonus/malus. Ces concepts ont été discutés et validés en collaboration avec le groupe.
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
