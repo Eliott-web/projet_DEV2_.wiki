@@ -64,6 +64,7 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * → Ajouter trois liens GitHub correspondant.
 
 main/rules/rule_list.py
+[list_rules](https://github.com/Eliott-web/projet_DEV2_/commit/fffda5d27fc51f3ff086b7e6badea4596645eef4#diff-6cff4a1d27dc09a3bf69a42d671e4ee10479b9c32d750e276b4377e7568ac1a0)
 ```python
 
  if not list_rules:
@@ -197,7 +198,7 @@ Collaboration avec l’équipe
 
 _Expliquer votre usage de Git :_
 
-J’ai fait plusieurs commits : j’en ai réalisé 18, et chaque commit regroupait plusieurs morceaux de code et fichiers.
+J’ai fait plusieurs commits : j’en ai réalisé 24, et chaque commit regroupait plusieurs morceaux de code et fichiers.
 
 ***
 
