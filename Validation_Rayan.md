@@ -136,19 +136,62 @@ print("Après exécution de Score x2 :", Score.baseAddPoints)
 ```
 ***
 
-## Comprendre et participer à l’organisation d’un projet informatique
+# Comprendre et participer à l’organisation d’un projet informatique
 
-### 9. Séance 3 — Participation
+## 9. Séance 3 — Participation
 
-_Expliquer votre apport dans le projet :_
+### Expliquer votre apport dans le projet :_
 
-* dans la pratique :
+### dans la pratique :
 
-j'ai fait tous le système de règle, le stockage et ainsi que les règles
+
+Système de règles
+
+- J’ai développé l’intégralité du système de règles du projet.
+- Il permet de définir, gérer et appliquer les différentes règles.
+
+Tests unitaires des règles
+
+- J’ai également réalisé un grand nombre de tests unitaires pour chaque règle afin de vérifier leur bon fonctionnement dans tous les cas possibles.
+
+- Ces tests permettent :
+
+  * de s’assurer que chaque règle fonctionne correctement
+
+  * de détecter rapidement les régressions
+
+  * de garantir la fiabilité du gameplay lors des modifications du code
+
+- Chaque règle possède ses propres tests, ce qui rend le système robuste et facile à déboguer.
+
+
+Fichier d’affichage des règles
+
+- J’ai également créé un fichier rules qui centralise et décrit l’ensemble des règles du mini-jeu.
+
+- Ce fichier est utilisé comme base pour :
+
+  * afficher les règles au joueur
+
+  * garder une trace claire et structurée des règles du jeu
+
+- L’affichage visuel des règles dans le mini-jeu a ensuite été repris et implémenté par un autre membre de l’équipe, à partir du fichier que j’ai conçu.
  
-* dans l’organisation :
+### dans l’organisation :
 
-J’ai dû collaborer à plusieurs reprises avec les autres personnes de l’équipe afin de faire fonctionner les règles et le système de règles, pour qu’ils se lancent correctement après les mini-jeux et que mes règles interagissent correctement avec leur code.
+Collaboration avec l’équipe
+
+- Pour concevoir le système de règles, j’ai dû analyser et comprendre le code des autres membres du groupe (mini-jeux, entités, systèmes existants).
+
+- Même si j’ai entièrement écrit le code des règles moi-même, j’ai travaillé en collaboration avec l’équipe afin de :
+
+  *  comprendre leurs systèmes
+
+  *  adapter les règles à leur fonctionnement
+
+  *  assurer une bonne intégration globale dans le projet
+
+- Cette collaboration a été essentielle pour garantir que les règles soient compatibles avec tous les mini-jeux.
 
 ### 10. Séance 3 — Git
 
@@ -160,14 +203,9 @@ J’ai fait plusieurs commits : j’en ai réalisé 18, et chaque commit regroup
 
 ## Bonus
 
-_Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
+### Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
 
-* Quantité de travail exceptionnelle
-* Qualité du travail remarquable
-* Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante → ajouter lien GitHub
-* Explications claires et structurées
-* Description sous forme de User Story
+J’ai développé le système de règles du jeu de plateau, centralisant toutes les règles dans un fichier dédié. Chaque règle est appliquée de manière aléatoire après un mini-jeu et retirée après le suivant. J’ai validé leur fonctionnement grâce à de nombreux tests unitaires et conçu le système pour qu’il s’intègre avec le reste du projet, tout en restant modulable, clair et facilement extensible.
 
 #### _Exemples supplémentaires possibles :_
 
