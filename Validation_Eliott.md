@@ -80,6 +80,20 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * décorateurs
 * → Ajouter trois liens GitHub correspondant.
 
+
+#### Voici mon générateur :
+```python
+import random
+
+#Fonction qui simule un lancer de dé
+multiplicateur = 1
+def lancer_de():
+    return random.randint(1, 3) * multiplicateur
+
+#print('Tu as obtenu :', lancer_de())
+```
+Lien du fichier dès : [die.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/plateau/die/die.py)
+
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
