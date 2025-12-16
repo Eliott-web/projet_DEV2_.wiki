@@ -204,7 +204,7 @@ J’ai fait plusieurs commits : j’en ai réalisé 24, et chaque commit regroup
 
 ## Bonus
 
-### Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
+Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
 
 J’ai développé le système de règles du jeu de plateau, centralisant toutes les règles dans un fichier dédié. Chaque règle est appliquée de manière aléatoire après un mini-jeu et retirée après le suivant. J’ai validé leur fonctionnement grâce à de nombreux tests unitaires et conçu le système pour qu’il s’intègre avec le reste du projet, tout en restant modulable, clair et facilement extensible.
 
