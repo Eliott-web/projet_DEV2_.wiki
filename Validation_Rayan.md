@@ -40,7 +40,7 @@ je n'ai pas eu besoin d'utiliser des getters et des setters
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
 main/rules/rule_list.py
-
+[list_rules](https://github.com/Eliott-web/projet_DEV2_/commit/fffda5d27fc51f3ff086b7e6badea4596645eef4#diff-6cff4a1d27dc09a3bf69a42d671e4ee10479b9c32d750e276b4377e7568ac1a0)
 ```python
 list_rules = []
 ```
