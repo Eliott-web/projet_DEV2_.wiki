@@ -36,7 +36,7 @@ On utilise des utils, des fonctions avec des noms en camelcase et une bonne orga
         return self._joueur
 ```
 
-[Voici mon property dans mon code score.py](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/score/score.py#L14)
+Lien du fichier score : [score.py](https://github.com/Eliott-web/projet_DEV2_/blob/28435dd032ae66103c7a2f02c1f3dfa407346c6d/main/score/score.py#L14)
 
 ### 5. Séance 2 — Containers
 
@@ -49,7 +49,7 @@ On utilise des utils, des fonctions avec des noms en camelcase et une bonne orga
         ]
 ```
 
-[garage.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/game_manager/mini_game/jeux/garage.py)
+Lien du fichier garage : [garage.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/game_manager/mini_game/jeux/garage.py)
 
 ### 6. Séance 2 — Exception
 
@@ -79,6 +79,11 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * générateurs (hors property)
 * décorateurs
 * → Ajouter trois liens GitHub correspondant.
+
+####Voici mon décorateur :
+```python
+
+```
 
 
 #### Voici mon générateur :
