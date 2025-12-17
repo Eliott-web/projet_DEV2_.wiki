@@ -78,7 +78,10 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 #### 3.1 Bonnes pratiques
 
-(+) Respect des bonnes pratiques : choix des variables, style PEP8, structures de contrôle claires, mise en page…
+* **Programmation orientée objet (POO) :** Utilisation systématique de **Classes** pour modéliser les entités principales du jeu (Score, mini-jeu, regles), garantissant l'encapsulation et la modularité.
+
+* **Modularité (```utils```) :** Création de modules d'**Utilitaires(```utils```)** pour isoler les fonctions de service (comme la validation des données), favorisant la réutilisabilité et la clarté du code.
+* **Nommage et clarté :** Application stricte de conventions de nommage claire et lisible. Tous les noms de **variables**, **de fichiers et de fonctions** sont descriptifs et sont rédigés **sans caractères spéciaux**, facilitant la lecture et la maintenance (conformément aux stan,dards **PEP 8**).
 
 #### 3.2 IDE et Linter
 
