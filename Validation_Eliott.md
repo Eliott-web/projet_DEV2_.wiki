@@ -15,7 +15,7 @@ J'ai participé activement à la phase de conception. Mes contributions principa
 * **Architecture du dépôt :** J'ai créé et structuré le dépôt du **GitHub** pour organiser de manière logique toutes les ressources du projet.
 * **Implémentation de fonctionnalités clés :** 
   * Conception et implémentation du **système de score**.
-  *Développement du **mini-jeu garage** (```garage.py```).
+  * Développement du **mini-jeu garage** (```garage.py```).
   * Mise en place du **système de dés** pour gérer l'aléatoire des mouvements et des actions.
 * **Modélisation UML :** J'ai contribué à la modélisation des composants principaux (dés, score, mini-jeu et contrôles).
  
@@ -89,25 +89,21 @@ def on_press(self, key):
 ```
 
 ### 7. Séance 2 — Avancé
+J'ai utilisé plusieurs fonctionnalités avancées en python.
 
-_Utilisation d’au moins trois fonctionnalités parmi :_
+a. **Décorateurs** (```@joueur.setter```)  
 
-* expressions régulières
-* filtres et maps
-* fonctions lambda
-* générateurs (hors property)
-* décorateurs
-* → Ajouter trois liens GitHub correspondant.
+_Déjà mentionné en section 4._ J'utilise le décorateur pour associer une logique de validation (via ```verifier_nom```) à l'affectation de l'attribut.
 
-#### Voici mon décorateur :
 ```python
 @joueur.setter
     def joueur(self, nouveau_nom):
         self._joueur = verifier_nom(nouveau_nom)
 ```
+b. **Fonction avec module standard** (```random```)  
 
+J'ai utilisé le module standard ```random``` pour simuler un lancer de dé dans la fonction ```lancer_de()```, introduisant l'aléatoire nécessaire pour la mécanique du jeu de plateau.
 
-#### Voici mon générateur :
 ```python
 import random
 
@@ -115,23 +111,26 @@ import random
 multiplicateur = 1
 def lancer_de():
     return random.randint(1, 3) * multiplicateur
-
-#print('Tu as obtenu :', lancer_de())
 ```
 Lien du fichier dès : [die.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/plateau/die/die.py)
+
+c. **Fonction de validation** (```verifier_nom```) **dans un module** ```utils```  
+
+J'ai développé une fonction de validation (```verifier_nom```) dans un module d'utilitaires (```utils```) pour garantir la qualité des données, bien que son déploiement soit prévu pour une phase ultérieur.
 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
+J'ai utilisé le fichier ```test.py``` pour vérifier mes fonctionnalités que j'avais développées.  
 
-Mes 2 test sont dans le même fichier
+Le fichier de test contient :
 
-Le premier est le test pour tester le score :
+* **Test du score :** Vérification de l'instanciation de l'objet ```Score```.
 ```python
 joueur1 = Score("Eliott")
 ```
 
-Le deuxième est pour essayer le code console du jeu voiture :
+* **Test du mini-jeu :** Vérification du lancement et de l'affichage du mini-jeu de la voiture.
 ```python
 car = MiniGameGarage()
 print(car)
