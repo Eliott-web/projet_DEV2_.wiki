@@ -1,4 +1,4 @@
-# Page principale du projet
+# 🕹️ Page principale du projet : 
 
 _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de manière adéquate._
 
@@ -14,14 +14,21 @@ _Pour chacun des points, expliquer ce que vous avez réalisé et compléter de m
 * Étudiant 3 — Rayan Kinet
 * Étudiant 4 — Emilien Henskens
 
-**Sujet du groupe**
+**🎯 Sujet et Concept du Jeu**
 
-_Nous voulons créer un jeu de plateau farfelu avec un rythme très rapide, pendant la partie des évènements imprévisibles (comme des règles qui changent ou même le contrôleurs,...)_
+Nous développons un **jeu de plateau farfelu** au rythme très rapide, jouable en solo sur console Python.  
+
+L'originalité du projet repose sur l'introduction d'**événements imprévisibles** en cours de partie, tels que :
+* Le changement dynamique des règles du jeu.
+* La modification des contrôles des mini-jeux.  
+
+Le but est de proposer une expérience ludique et décalée où le joueur doit s'adapter constamment.
     
 ***
 
 ## Validations individuelles
 
+Veuillez consulter les pages Wiki individuelles pour le détail des contributions de chacun :
 * [Validation Étudiant 1 – Eliott Sauvenière](https://github.com/Eliott-web/projet_DEV2_/wiki/Validation_Eliott)
 * [Validation Étudiant 2 – Noah Ketels](https://github.com/Eliott-web/projet_DEV2_/wiki/Validation_Noah)
 * [Validation Étudiant 3 – Rayan Kinet](https://github.com/Eliott-web/projet_DEV2_/wiki/Validation_Rayan)
@@ -33,24 +40,23 @@ _Nous voulons créer un jeu de plateau farfelu avec un rythme très rapide, pend
 
 ## Projet
 
-### 1. Rédiger un cahier des charges fonctionnel
+### 🚧 1. Rédiger un cahier des charges fonctionnel
 #### 1.1 Cahier des Charges
 
-_Exprime un besoin client de manière claire et précise._
-
-[Lien vers le cahier des charges](https://github.com/Eliott-web/projet_DEV2_/wiki/Cahier_des_charges)
+* **Description :** Le Cahier des Charges (CdC) exprime le besoin client de manière claire et précise, définissant les fonctionnalités attendues (mini-jeux, système de score, etc.) et les contraintes non fonctionnelles (performance, robustesse).
+* **Lien vers le Cahier des charges :** [Cahier_des_charges](https://github.com/Eliott-web/projet_DEV2_/wiki/Cahier_des_charges)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 
-_Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation._
-
-[Échange avec le bot](https://chatgpt.com/share/69048392-f4bc-8008-8f0f-b57c80b21770)
+💬 **Échange avec le Chatbot**
+* **Description :** Intégration de la conversation réalisée avec l'outil d'aide à la conception, utilisée pour structurer et valider les exigences du CdC.
+* [Échange avec le bot](https://chatgpt.com/share/69048392-f4bc-8008-8f0f-b57c80b21770)
 
 
 ***
 
 
-### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
+### 📐 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
 #### 2.1 Diagrammes de classes
 
