@@ -44,6 +44,8 @@ J'ai réaliser les items du jeu. J'ai défini une classe de base Item et des cla
 _@property : utilisation des getters et setters._
 _→ Ajouter le lien GitHub correspondant._
 
+Je n'ai pas eu la possibilité d'utiliser @property dans mon code. 
+
 ### 5. Séance 2 — Containers
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
@@ -57,6 +59,8 @@ J'ai utiliser la création de listes dans le but de créer l'inventaire du pion.
 
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 _→ Ajouter le lien GitHub correspondant._
+
+Je ne l'ai pas ajouté car il n'était pas pertinent dans ma partie du projet. 
 
 ### 7. Séance 2 — Avancé
 
@@ -99,4 +103,4 @@ J'ai respecté l'arborescence définie avec le groupe. Je n'ai partagé mon code
 
 
 
-_Dernière mise à jour : [date]_
+_Dernière mise à jour : 17/12/2025_
