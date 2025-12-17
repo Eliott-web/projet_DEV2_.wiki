@@ -63,8 +63,45 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 (++) Les diagrammes UML sont corrects et répondent au besoin.
 
 #### 2.2 EPIC / User stories
+* **(+) L’application est découpée en EPIC et User Stories**.  
 
-(+) L’application est découpée en EPIC et User Stories.
+Nous avons structuré le développement autour des cinq EPIC suivants :
+
+**🌟 EPIC 1 : Gestion du Plateau**  
+Cet EPIC couvre toutes les interactions de base avec le plateau de jeu.
+* **En tant que joueur**, je veux pouvoir **me déplacer sur l'ensemble du plateau** afin de pouvoir progresser vers la victoire.
+* **En tant que joueur**, je veux **interagir avec les cases du plateau** pour recevoir ou utiliser des items.
+* **En tant que joueur**, je veux **voir l'interface graphique du plateau** pour visualiser ma position et celle des autres éléments du jeu.
+* **En tant que joueur**, je veux **atterrir sur une case Magasin** pour pouvoir interagir avec la boutique et dépenser mes points.
+* **En tant que joueur**, je dois **disposer d'une légende des commandes** pour savoir comment naviguer et interagir avec l'interface du plateau.
+* **En tant que joueur**, je veux qu'une **légende s'affiche sur la case Magasin** pour savoir comment ouvrir la boutique et l'utiliser.  
+
+**🕹️ EPIC 2 : Gestion du Mini-Jeu**  
+Cet EPIC concerne l'expérience utilisateur et les règles d'interaction pendant les mini-jeux.
+* **En tant que joueur**, je veux **voir le temps restant pour le mini-jeu** afin de savoir combien de temps je dois tenir avant la fin.
+* **En tant que joueur**, je veux **recevoir une notification visuelle claire** m'indiquant si j'ai gagné ou perdu le mini-jeu.
+* **En tant que joueur**, je veux **disposer d'un visuel clair des mini-jeux** afin de pouvoir interagir efficacement avec eux.
+* **En tant que joueur**, je veux **qu'un temps de préparation s'affiche** avant le début du mini-jeu pour avoir le temps de lire et de comprendre les commandes à utiliser.
+* **En tant que joueur**, je veux **voir les entités (ex : voiture, Mob) bouger à l'écran** afin de pouvoir les contrôler ou interagir avec elles pendant le mini-jeu.  
+
+**💰 EPIC 3 : Gestion des Scores (Points)**  
+Cet EPIC se concentre sur l'affichage et l'impact des ressources du joueur.
+* **En tant que joueur**, je veux **voir mon score (points/argent) affiché sur mon écran** afin de savoir si je peux acheter des items au magasin.
+* **En tant que joueur**, je dois **faire attention à mon score de vie** afin de ne pas atteindre zéro et de ne pas mourir.  
+
+**🎲 EPIC 4 : Gestion des Règles Dynamiques**  
+Cet EPIC est essentiel pour l'aspect imprévisible et farfelu du jeu.
+* **En tant que joueur**, je veux qu'une **règle spéciale s'active aléatoirement** afin de ne pas avoir d'effet redondant et de maintenir la surprise.
+* **En tant que joueur**, je veux **avoir des règles bonus et des règles malus** afin d'avoir une difficulté variable sur le plateau.
+* **En tant que joueur**, je veux qu'une **règle Score x2 pour les mini-jeux** puisse s'activer afin de gagner le double de points lors d'une réussite.
+* **En tant que joueur**, je veux qu'une **règle double le lancer de dé** puisse s'activer afin d'avancer plus vite sur le plateau.  
+
+**🎒 EPIC 5 : Gestion des Items**  
+Cet EPIC détaille la façon dont le joueur interagit avec les objets collectés.
+* **En tant que joueur**, je veux **pouvoir acheter un item** afin de bénéficier de son avantage ou de son effet spécifique.
+* **En tant que joueur**, je veux **disposer d'un inventaire visuel** pour voir rapidement les items que je possède.
+* **En tant que joueur**, je veux **voir le visuel de mes items** afin de pouvoir les identifier rapidement dans mon inventaire.
+* **En tant que joueur**, je veux **pouvoir utiliser mes items** à un moment opportun afin de déclencher leur effet.
 
 #### 2.3 Application obtenue
 
