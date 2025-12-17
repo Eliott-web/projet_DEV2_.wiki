@@ -158,7 +158,18 @@ L'image ci-dessous représente la maquette initiale de ce que nous visions pour 
 
 
 #### 3.4 Interface console
+* **(+++) Programme Python interactif avec interface en ligne de commande claire et documentée**.  
 
+**Affichage et Structure**
+* **Rendu du plateau :** Le rendu du plateau et des informations de jeu est géré par une série de commandes ```print``` successives. Chaque ```print``` est utilisé pour afficher une ligne ou une section spécifique (comme les cases du plateau), créant ainsi une visualisation en mode texte dynamique.
+* **Affichage des Informations :** Le **score** et les informations essentielles sont affichés de manière cohérente dans un **coin de la console** à chaque tour de jeu.
+* **Gestion des Menus :** Des **fonctions spécifiques** ont été développées pour gérer l'affichage de chaque menu (Magasin, Inventaire, etc.), permettant de basculer facilement et proprement entre les différentes vues.  
+
+**Interaction Utilisateur**
+* **Mécanisme d'Interaction :** Les interactions avec le jeu (déplacement, choix dans les menus, utilisation d'items) se font par la saisie de texte dans la console, utilisant la fonction ```input()```.  
+
+**Adaptation des Mini-jeux**
+* **Compromis Technique :** Pour les mini-jeux qui nécessitaient initialement une interface graphique complexe (comme le parking ou Super Mario), nous avons pris la décision de les **remplacer par d'autres jeux** compatibles avec l'environnement console (basés sur le temps de réaction ou des énigmes textuelles), assurant ainsi la jouabilité et le respect des contraintes techniques.
 
 
 #### 3.5 Cohérence
