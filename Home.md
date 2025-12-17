@@ -104,9 +104,23 @@ Cet EPIC détaille la façon dont le joueur interagit avec les objets collectés
 * **En tant que joueur**, je veux **pouvoir utiliser mes items** à un moment opportun afin de déclencher leur effet.
 
 #### 2.3 Application obtenue
+* **(+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli)**.  
 
-(+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).
+L'application finale est un **jeu de plateau fonctionnel et dynamique** qui répond pleinement aux besoins spécifiés et dépasse les exigences de base du projet.  
 
+**🎮 Vue d'Ensemble de l'Application**
+Le projet a été développé principalement avec une **Interface Utilisateur Graphique (GUI)** pour une expérience utilisateur riche. Une **version console** complémentaire a également été créée, servant à la fois d'alternative d'exécution simple et de plateforme facilitant les tests unitaires.  
+
+**🎲 Mécaniques de Jeu Dépassement des Exigences**
+* **Règles Aléatoires (Rejouabilité) :** Les règles du jeu sont générées de manière **aléatoire** à chaque partie. Cette mécanique renouvelle l'expérience et **évite la redondance**, assurant une forte rejouabilité. Les règles aléatoires peuvent modifier la partie en :
+  * Doublant les points gagnés ou le lancer de dé (bonus).
+  * Appliquant des malus (ex : réduction du temps des mini-jeux de 5 secondes).
+* **Système de Score Stratégique :** Le système de score est basé sur une **monnaie unique** qui représente simultanément les **points de vie** du joueur. La partie se termine par un Game Over lorsque le score atteint zéro.
+* **Magasin Dynamique :** Un magasin apparaît de manière **aléatoire** sur le plateau et permet d'acheter des objets bonus. Le fait que la monnaie soit aussi la vie oblige le joueur à faire des **choix stratégiques cruciaux** avant chaque achat.
+* **Mini-Jeux Réactifs :** Les mini-jeux intégrés sont conçus pour être **rapides et faciles à comprendre**, mais exigent une **bonne réactivité** de la part du joueur.
+  * Une défaite entraîne une pénalité de **3 points**.
+  * Une victoire permet de gagner **5 points**.
+  * Certains mini-jeux exigent d'éviter des entités à l'écran, augmentant le défi.
 
 ***
 
