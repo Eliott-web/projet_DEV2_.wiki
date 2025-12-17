@@ -154,46 +154,16 @@ Lien du fichier test : [test.py](https://github.com/Eliott-web/projet_DEV2_/blob
 
 #### 🧭 **Organisation et Conception**
 * **Documentation du projet (Wiki) :** J'ai initié, conçu et rédigé la plus part des pages du **Wiki**, couvrant à la fois la documantation générale du projet et la structure des validations individuelles et aussi du **Cahier des charges**.
-* **Architecture du dépot GitHub :** J'ai géré la **conception et l'arborescence complète du dép**
+* **Architecture du dépot GitHub :** J'ai géré la **création du dossier** ```copy``` pour l'archivage des version clés.
 
 
 ### 10. Séance 3 — Git
-
-_Expliquer votre usage de Git :_
-
-J'ai créer les pages du Wiki, j'ai créé le fichier copy
-
-J'ai fait 32 commit mais c'est chaque fois des codes complètes fonctionnelle qui étaient commit
-* utilisation de branches
-* autres éléments pertinents
+J'ai utilisé Git non seulement pour la gestion du code, mais aussi comme outil d'organisation et de documentation.
+* **Gestion des commits en qualité :** J'ai effectué **32 commits**. J'ai privilégié l'intégration de **blocs de code complets et fonctionnels** à chaque commit, assurant ainsi que le dépôt principal restait stable et exempt d'erreur d'intégration.
+* **Documentation via Git :** J'ai géré la documentation en créant l'ensemble des pages du **Wiki** (conception individuelle et collective) et en exploitant la fonctionnalité du Wiki rattachée au dépot.
+* **Archivage de Version :** J'ai créé le dossier ```copy``` pour que l'on puisse stocker des versions du code, facilitant le retour arrière.
+* **Workflow :** Le travail a été mené en intégrant directement les fonctionnalités stables à la branche ```main```.
 
 ***
 
-## Bonus
-
-_Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
-
-* Quantité de travail exceptionnelle
-* Qualité du travail remarquable
-* Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante → ajouter lien GitHub
-* Explications claires et structurées
-* Description sous forme de User Story
-
-#### _Exemples supplémentaires possibles :_
-
-* Application communiquant via des sockets
-* Application exploitant une base de données
-* Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
-* Programmation concurrente
-* Packaging complet d’une application (exécutable autonome)
-* Mise en place d’un système de logs adéquat
-* Workflow collaboratif Git (branches parallèles)
-* Automatisation d’étapes DevOps (CI/CD)
-* Pipeline avec GitHub Actions
-* Script automatisant des tâches système
-* ...
-
-***
-
-_Dernière mise à jour : [date]_
+_Dernière mise à jour : [17-12-25]_
