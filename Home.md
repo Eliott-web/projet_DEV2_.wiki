@@ -120,8 +120,11 @@ L'image ci-dessous représente la maquette initiale de ce que nous visions pour 
 
 
 #### 3.5 Cohérence
+* **(+) Le code correspond aux diagrammes de classes**.  
 
-(+) Le code correspond aux diagrammes de classes.
+La modélisation initiale a servi de fondation solide pour le développement. Bien que la hiérarchie et les relations exactes définies dans les diagrammes **UML n'aient pas été strictement respectées** lors de l'implémentation finale, toutes les classes prévues dans le modèle sont bien présentes dans le code.  
+
+Ceci garantit que la couverture fonctionnelle définie par l'UML est atteinte, malgré les ajustements d'architecture nécessaires en cours de développement.
 
 #### 3.6 Interface GUI
 * **(+++) Programme Python interactif avec interface graphique claire et ergonomique**.
@@ -142,9 +145,13 @@ Nous avons utilisé la bibliothèque **Pygame** pour développer l'interface uti
 (++) Manipulation de fichiers.
 
 #### 3.8 Qualité
+* **(+++) Application de qualité : technique, stable, sans bug**.  
 
-(+++) Application de qualité : technique, stable, sans bug.
+**🛠️ Stabilité et Robustesse**
+L'application démontre une bonne qualité technique et une **stabilité générale**. L'utilisation des bonnes pratiques et de la POO a permis de minimiser les erreurs.
 
+**🐛 Gestion des Bugs**
+Les bugs majeurs sont absents, permettant une expérience de jeu fluide. Cependant, des **bugs mineurs et esthétiques** peuvent survenir, notamment un problème ponctuel de **superposition de texte** dans l'interface graphique (GUI) qui n'a pas pu être résolu dans les délais impartis.
 
 ***
 
