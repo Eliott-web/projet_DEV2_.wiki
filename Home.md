@@ -74,7 +74,7 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 ***
 
 
-### 3. Écrire une application Python en suivant les bonnes pratiques de programmation
+### 🐍 3. Écrire une application Python en suivant les bonnes pratiques de programmation
 
 #### 3.1 Bonnes pratiques
 
@@ -89,19 +89,43 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 #### 3.3 MVP
 
-(+) Un MVP a été réalisé.
+Voici notre premier code pour essayer d'afficher notre plateau
+
+```python
+from plateau.plateau_utils import *
+
+
+print("hello world")
+print("test")
+
+
+print("slt")
+plat = makePlateau()
+plat.addPath(makePath())
+print(plat)
+```
 
 #### 3.4 Interface console
 
-(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
+
 
 #### 3.5 Cohérence
 
 (+) Le code correspond aux diagrammes de classes.
 
 #### 3.6 Interface GUI
+* **(+++) Programme Python interactif avec interface graphique claire et ergonomique**.
+Nous avons utilisé la bibliothèque **Pygame** pour développer l'interface utilisateur graphique (GUI).  
 
-Pour l'interface GUI nous avons utilisé pygame
+**Architecture d'Affichage (Widget Manager)**
+* **Design Pattern :** Nous avons implémenté un ```WidgetManager``` (```widget_manager```) qui centralise la gestion et le rendu de tous les éléments visuels à l'écran.
+* **Fonctionnement :** Dans la boucle principale du jeu, le ```widget_manager``` itère sur l'ensemble des **widgets** stockés (instances de ```ImageWidget``` ou ```TextWidget```). Il utilise ensuite leurs données de position et de taille pour effectuer le rendu des éléments à l'endroit exact prévu.
+* **Affichage Dynamique :** Cette architecture permet un **affichage dynamique** et efficace, crucial notamment pour les mini-jeux où les éléments bougent rapidement.  
+
+**Encapsulation des Entités (Sprites)**
+* **La classe ```Mob``` :** Nous avons permis aux instances de la classe ```Mob``` (nos entités de jeu) de se voir assigner un ```ImageWidget```.
+* **Rendu des Sprites :** En associant la position du ```Mob``` à son ```ImageWidget``` correspondant, nous garantissons que le "sprite" (l'image) suit précisément les coordonnées de l'entité dans le jeu.
+* **Éléments Statiques :** Les autres éléments d'interface (arrière-plans, informations fixes) sont gérés comme des ```ImageWidget``` ou ```TextWidget``` flottants, non rattachés à des entités mobiles.
 
 #### 3.7 Fichiers
 
