@@ -89,7 +89,12 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 #### 3.3 MVP
 
-Voici notre premier code pour essayer d'afficher notre plateau
+* **(+) Un MVP fonctionnel a été réalisé**.  
+
+Nous avons rapidement créé un **Minimum Viable Product (MVP)** afin de valider l'architecture de base de notre plateau et de s'assurer que la structure était fonctionnelle.  
+
+**🏗️ Validation du Modèle de Plateau**  
+Le code suivant démontre l'initialisation du plateau et l'ajout d'un chemin, confirmant que les classes de base (```Plateau``` et ```Path```) sont opérationnelles :
 
 ```python
 from plateau.plateau_utils import *
@@ -104,6 +109,11 @@ plat = makePlateau()
 plat.addPath(makePath())
 print(plat)
 ```
+
+**🖼️ Représentation de l'Objectif Visuel**  
+L'image ci-dessous représente la maquette initiale de ce que nous visions pour l'affichage en console ou graphique, validant ainsi la structure linéaire et les concepts de chemins du jeu de plateau :
+<img width="915" height="531" alt="image" src="https://github.com/user-attachments/assets/3c80b5e1-7faa-4d61-b18b-0fdf193bb9bb" />
+
 
 #### 3.4 Interface console
 
