@@ -98,7 +98,7 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 #### 3.6 Interface GUI
 
-(+++) Programme Python interactif avec interface graphique claire et ergonomique.
+Pour l'interface GUI nous avons utilisé pygame
 
 #### 3.7 Fichiers
 
@@ -122,20 +122,37 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 ***
 
 
-### 5. Comprendre et participer à l’organisation d’un projet informatique
+### 🚀 5. Comprendre et participer à l’organisation d’un projet informatique
 
 #### 5.1 Projet
+Cette section liste nos réalisations et les défis rencontrés pour chaque phase du cycle de vie du projet :
 
-(++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :
+**Analyse & Planning**
+* **Réalisé :** L'analyse des besoins a abouti à un **Cahier des Charges (CdC)** ambitieux, centré sur l'imprévisibilité et le rythme rapide.
+* **Défis :** L'objectif s'est révélé **trop ambitieux** pour la durée impartie, notamment concernant le système de plateau.
 
-1. Analyse
-2. Planning
-3. Design
-4. Développement
-5. Testing
-6. Déploiement
-7. Maintenance
-8. Évaluation
+**Design**
+* **Réalisé :** Modélisation UML et architecture bien définies (POO) pour les modules clés (Score, Dés, Mini-jeux).
+
+**Développement**
+* **Réalisé :** Création d'un moteur de jeu fonctionnel avec **deux mini-jeux** jouables, un **affichage de plateau** initial, des **règles dynamiques** opérationnelles et un système d'**items**.
+* **Défis :**
+  * **Problèmes d'importation :** Nous avons rencontré des difficultés techniques liées à la **gestion des chemins d'importation** entre les différents modules Python.
+  * **Adaptation Console :** Nous avons dû **concevoir des mini-jeux différents** (et plus simples) que ceux initialement prévus pour une interface graphique (GUI), afin de garantir la jouabilité en mode console.
+  * **Fonctionnalités non implémentées :** Nous n'avons pas eu le temps de développer la fonctionnalité de **chemins multiples** sur le plateau ni d'ajouter les **skins pour les pions**.
+
+**Testing**
+* **Réalisé :** Tests de validation réalisés pour les modules principaux (Score, Mini-jeux).
+
+**Maintenance & Améliorations Futures**
+* **Défis Actuels (Maintenance) :** Des problèmes de **nommage de fichiers** (ex: utilisation de majuscules et de caractères spécifiques dans les noms de règles) ont pu rendre la lecture et la maintenance du code plus complexes que prévu.
+* **Axes d'Amélioration :** Nous souhaitons implémenter les fonctionnalités suivantes pour améliorer le projet :
+  * Ajouter une **IA qui se moque du joueur** pour renforcer l'aspect farfelu.
+  * Développer **plus de règles** pour les mini-jeux existants et créer de nouveaux jeux encore plus décalés.
+  * Corriger les problèmes de nommage pour faciliter la **maintenance à long terme**.
+
+**Évaluation**
+* **Bilan :** Malgré un objectif initial très ambitieux qui n'a pas pu être atteint dans son intégralité (notamment le système multi-chemin), nous sommes satisfaits. Nous avons réussi à livrer un socle fonctionnel et ludique, comprenant **deux mini-jeux, un affichage de plateau, des règles dynamiques et des items**, tout en développant une solution robuste et modulaire en Python.
 
 ***
 
