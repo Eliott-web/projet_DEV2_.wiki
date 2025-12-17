@@ -1,11 +1,12 @@
-## Cahier des charges – Projet Python
+## 📝 Cahier des charges – Projet Python
 
 _Voici une proposition de template à compléter pour le cahier des charges. Vous pouvez l'adapter._
 
 ## 1. Contexte et définition du problème
 
-_Le projet consiste à créer un jeu de plateau pour un joueur unique, avec des mini-jeux rapides et des événements imprévisibles. L’objectif est de proposer une expérience ludique et décalée où les règles et les contrôles peuvent changer en cours de partie, pour surprendre et amuser le joueur.
-Le jeu se déroule dans un environnement 2D, accessible sur un ordinateur avec Python._
+Le projet vise à développer un **jeu de plateau interactif solo** codé en Python. L'originalité réside dans l'intégration de **mini-jeux rapides et d'évènements aléatoires** visant à modifier dynamiquement les règles du jeu.  
+
+L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible**, forçant le joueur à s'adapter constamment à des conditions changeantes. Le jeu s'exécutera dans un environnement textuel 2D.
 
 ## 2. Objectifs du projet
 
