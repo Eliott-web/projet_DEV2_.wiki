@@ -115,7 +115,8 @@ print(plat)
 ```
 
 **🖼️ Représentation de l'Objectif Visuel**  
-L'image ci-dessous représente la maquette initiale de ce que nous visions pour l'affichage en console ou graphique, validant ainsi la structure linéaire et les concepts de chemins du jeu de plateau :
+L'image ci-dessous représente la maquette initiale de ce que nous visions pour l'affichage en console ou graphique, validant ainsi la structure linéaire et les concepts de chemins du jeu de plateau :  
+
 <img width="915" height="531" alt="image" src="https://github.com/user-attachments/assets/3c80b5e1-7faa-4d61-b18b-0fdf193bb9bb" />
 
 
