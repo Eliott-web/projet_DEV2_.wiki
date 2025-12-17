@@ -17,7 +17,8 @@ J'ai participé activement à la phase de conception. Mes contributions principa
   * Conception et implémentation du **système de score**.
   * Développement du **mini-jeu garage** (```garage.py```).
   * Mise en place du **système de dés** pour gérer l'aléatoire des mouvements et des actions.
-* **Modélisation UML :** J'ai contribué à la modélisation des composants principaux (dés, score, mini-jeu et contrôles).
+* **Modélisation UML :** 
+  * J'ai contribué à la modélisation des composants principaux (dés, score, mini-jeu et contrôles).
  
 ***
 
