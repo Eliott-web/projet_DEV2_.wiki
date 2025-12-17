@@ -85,7 +85,11 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 #### 3.2 IDE et Linter
 
-(+) Utilisation d’un IDE avec un linter adéquatement configuré.
+* **(+) Utilisation d’un IDE avec un linter adéquatement configuré**.  
+
+Nous avons veillé à maintenir une haute qualité de code tout au long du développement en utilisant des outils professionnels :
+* **Environnements de Développement (IDE) :** Nous avons travaillé avec **VS Code** et **PyCharm**.
+* **Linter :** Nous avons utilisé les fonctionnalités de *linter* par défaut à ces IDE.
 
 #### 3.3 MVP
 
