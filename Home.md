@@ -212,9 +212,20 @@ Les bugs majeurs sont absents, permettant une expérience de jeu fluide. Cependa
 ### 4. Valider le code produit
 
 #### 4.1 Testing
+* **(++) Tests réalisés, politique de tests et code coverage**.  
 
-(++) Tests réalisés, politique de tests et code coverage.
+Nous avons mis en place une politique de **tests unitaires** rigoureuse pour garantir la fiabilité et le bon fonctionnement de chaque composant du projet.  
 
+**🧪 Organisation et Couverture**
+* **Structure des Tests :** Les tests ont été placés dans un dossier séparé, en dehors de la structure du code source principal (```main```). Cette organisation permet de tester globalement et isolément les modules sans dépendance à la boucle principale du jeu.
+* **Fonctionnalités Testées :** Nous avons ciblé la majorité des fonctionnalités clés, notamment :
+  * La validation des **règles du jeu** (ex: activation des règles dynamiques).
+  * La **gestion des scores** (calculs, mises à jour, validation des entrées).
+  * Le bon déroulement et le résultat des **mini-jeux**.
+* **Test d'Intégration (Fichier ```main```) :** Un test unitaire spécifique a également été exécuté sur le fichier ```main``` pour s'assurer que le programme principal s'initialise et s'exécute correctement.  
+
+**🛡️ Validation**
+Cette politique de tests a permis de valider l'exactitude des différentes fonctionnalités du jeu et d'assurer une **bonne couverture du code**, confirmant la robustesse de la solution développée.
 
 ***
 
