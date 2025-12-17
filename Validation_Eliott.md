@@ -146,13 +146,14 @@ Lien du fichier test : [test.py](https://github.com/Eliott-web/projet_DEV2_/blob
 
 ### 9. Séance 3 — Participation
 
-_Expliquer votre apport dans le projet :_
+#### 🛠️ **Apport Technique**
+* **Mini-jeu garage (```garage.py```) :** Développement complet du code du mini-jeu interactif, incluant la gestion des mouvements et des obstcales.
+* **Système de score (```score.py```) :** Conception et mise en place de la logique de score, y compris le développement d'un module pour la validation du pseudo du joueur (qui n'est pas encore implémenté dans le jeu).
+* **Mécanique d'aléatoire (```die.py```) :** Créationdu système de dés basé sur le module ```random``` pour intégrer l'aléatoire nécessaire aux déplacement sur le plateau..
+* **Gestion de contôle :** Implémentation du système de contrôle de type **ZQSD** (```controle_type_zqsd.py```) pour interagir avec le mini-jeu.
 
-#### En pratique
-* J'ai créé le code du mini-jeu garage.py
-* J'ai créé le principe de score. J'ai utilisé des utils et j'ai aussi créé un fichier pour vérifier le nom du joueur qui n'est pas utilisé pour le moment mais qui pourrait être déployer plus tard.
-* J'ai créé le dès pour pouvoir faire avancer le pion aléatoirement grâce au module random [die.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/plateau/die/die.py)
-* J'ai créé le le système de contrôle de type ZQSD [controle_type_zqsd.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/main/game_manager/mini_game/controls/control_type_zqsd.py)
+#### 🧭 **Organisation et Conception**
+* **Documentation du dépot GitHub :**
 
 #### Dans l’organisation
 * J'ai fait la conception de tout le Github
