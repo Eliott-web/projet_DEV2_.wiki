@@ -153,11 +153,8 @@ Lien du fichier test : [test.py](https://github.com/Eliott-web/projet_DEV2_/blob
 * **Gestion de contôle :** Implémentation du système de contrôle de type **ZQSD** (```controle_type_zqsd.py```) pour interagir avec le mini-jeu.
 
 #### 🧭 **Organisation et Conception**
-* **Documentation du dépot GitHub :**
-
-#### Dans l’organisation
-* J'ai fait la conception de tout le Github
-* J'ai participé à la création de la majorité des règles
+* **Documentation du projet (Wiki) :** J'ai initié, conçu et rédigé la plus part des pages du **Wiki**, couvrant à la fois la documantation générale du projet et la structure des validations individuelles et aussi du **Cahier des charges**.
+* **Architecture du dépot GitHub :** J'ai géré la **conception et l'arborescence complète du dép**
 
 
 ### 10. Séance 3 — Git
