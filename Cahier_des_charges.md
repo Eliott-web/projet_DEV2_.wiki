@@ -12,15 +12,15 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
 
 * Créer un jeu de plateau farfelu à rythme rapide.
 * Ajouter des événements imprévisibles, comme des règles qui changent à chaque mini-jeu.
-* Assurer la rejouabilité avec des mini-jeux plus rapides et des bosses supplémentaires au second tour.
+* Assurer la rejouabilité avec des mini-jeux.
+* créer un système d'inventaire pour stocker nos items qu'on achète au magasin qui apparaît aleatoirement sur le plateau.
 
 ## 3. Périmètre et limites
 
 ### Inclus dans le projet :
-* Jeu 2D avec plateau linéaire et chemins alternatifs.
-* Mini-jeux courts (3 à 4 secondes).
+* Jeu 2D avec plateau linéaire
+* Mini-jeux qui durent 10 secondes.
 * Système de points représentant argent et vie.
-* Cases spéciales et aléatoires avec effets variés.
 * Shop pour acheter des bonus.
 * Règles farfelues et évolutives.
 
@@ -29,15 +29,17 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
 * Plus de 20 mini-jeux.
 * Tours et cases illimités.
 * Tout dépassement de la durée du projet.
+* deux skins pour le pion
+* chemin alternative
+* des cases spéciaux avec des cases évènements 
 
 ## 4. Fonctionnalités attendues
 
 ### Fonctions principales :
 
 * Mini-jeux avec durée courte et divers contrôles.
-* Cases spéciales avec effets aléatoires (malus, bonus, esthétique, nouveau chemin).
-* Système de règles additives (ex. inverser les touches, changer la langue).
-* Plateau dynamique avec chemin principal et chemins alternatifs.
+* case magasin aleatoire.
+* Système de règles additives (ex. reculer de plusieurs cases, le temps des mini-jeux sont plus court,...).
 * Points (argent et vie) et shop.
 
 ### Fonctions secondaires (optionnelles) :
