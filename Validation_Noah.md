@@ -79,7 +79,7 @@ Je m'en suis servi dans path:
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-J'ai créé des fichiers en dehors du dossier Main, afin de pouvoir tester le mini jeu super mario, ainsi que l'interface et le jeu en lui même. (J'ai du les supprimer pour la propreté...)
+Pour la class Hitbox, une sécurité était importante j'ai mis beaucoup de pre et posts dans la majorité des [Fonctions utilitaires](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/game_manager/mini_game/entities/hitbox.py#L59)
 
 ***
 
