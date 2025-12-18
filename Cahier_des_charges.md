@@ -42,24 +42,24 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
 
 ### Fonctions secondaires (optionnelles) :
 
-* Deux skins pour le pion.
+* un skin pour le pion.
 * Algorithme moqueur pour ajouter de l’humour.
-* Changement de langue en chinois.
 
 **Utilisateur concerné :** Joueur unique sur PC.
-**Résultat attendu :** Une partie complète avec mini-jeux, événements aléatoires et règles farfelues.
+**Résultat attendu :** Une partie complète avec mini-jeux, événements aléatoires et règles farfelues qui se lance aléatoirement.
 
 ## 5. Contraintes techniques et autres
 
 * Design graphique du plateau et des personnages.
-* Gestion des problèmes de code (erreurs et bugs).
-* Performance : mini-jeux très rapides (3–4 secondes).
-* Respect de la limite de temps du projet.
+* Gestion des problèmes de code (erreurs et bugs): 
+  * Dans ce projet de groupe en Python, nous avons mis en place de nombreuses vérifications dans chaque fichier afin de limiter les erreurs. Nous avons réalisé beaucoup de tests unitaires pour nous assurer du bon fonctionnement des différentes parties du jeu de plateau. Lorsqu’un problème ou un bug apparaissait, les messages d’erreur et les tests nous permettaient d’identifier rapidement la source du problème et de le corriger efficacement. Cette approche nous a aidés à maintenir un code stable et fonctionnel tout au long du projet.
+* Performance : les mini-jeux dure 10 secondes.
+* Respect de la limite de temps du projet : oui ,nous avons respecter le délai
 
 ## 6. Données, stockage et intégration
 
-* Texte et dialogues : JSON.
-* Règles : stockage dans un objet Python.
+* Texte et dialogues : python.
+* Règles : stockage dans un array Python.
 * Mini-jeux : sous forme de classes Python.
 * Intégration de nouveaux contrôles et règles dynamiques dans le code.
 
@@ -67,7 +67,7 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
 
 * Création de l'UML : 31/10/2025 --> 09/11/2025
 * Création du CdC : 31/10/2025 --> 12/11/2025
-* Création du MVP : ??/??/???? --> ??/??/????
+* Création du MVP : 09/11/2025 --> 11/12/2025
 
 ## 8. Critères de validation / acceptation
 
