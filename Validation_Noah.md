@@ -69,6 +69,8 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * générateurs (hors property)
 * décorateurs
 
+Je m'en suis servi dans path:
+
 * [Décorateur](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/plateau/path/path.py#L32)
 * [Expression régulière](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/plateau/path/path.py#L22C8-L22C58)
 * [Fontion lambda](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/plateau/path/path.py#L54)
