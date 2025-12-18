@@ -208,8 +208,23 @@ Nous avons utilisé la bibliothèque **Pygame** pour développer l'interface uti
 * **Éléments Statiques :** Les autres éléments d'interface (arrière-plans, informations fixes) sont gérés comme des ```ImageWidget``` ou ```TextWidget``` flottants, non rattachés à des entités mobiles.
 
 #### 3.7 Fichiers
+* **(++) Manipulation de fichiers et structuration modulaire.**  
 
-(++) Manipulation de fichiers.
+La gestion des fichiers de ce projet repose sur une architecture claire et modulaire. Cette séparation des responsabilités permet d'isoler les fonctionnalités et de faciliter l'évolution du code.
+
+**📁 Arborescence et Organisation du Projet**  
+Le projet est structuré en paquets (packages) logiques :
+* **Plateau :** Regroupe la logique de génération des cases et les algorithmes de déplacement.
+* **Score :** Gère la double ressource **(Argent / Vie)**. Ces fichiers sont sollicités dynamiquement pour mettre à jour l'état du joueur.
+* **Règles :** Dossier critique contenant les scripts des bonus, des malus et du mode "Hard". L'appel de ces fichiers est piloté par un sélecteur aléatoire.
+* **Items :** Stockage indépendant des objets bonus. Cette isolation permet d'ajouter de nouveaux items sans impacter le moteur de règles.
+* **Game Managers :** Le "cerveau" du projet qui coordonne les interactions entre le plateau, les règles et le score.
+* **Interface Graphique (GUI) & Main Console :** Séparation stricte entre la logique d'affichage Pygame et le mode texte.
+* **Main Loop :** Contient le point d'entrée et la boucle orchestrale (Dé → Règle → Mini-jeu → Update).  
+
+**⚙️ Logique de Manipulation**
+* **Importations Dynamiques :** Les fichiers ne sont chargés qu'au moment opportun (Lazy Loading conceptuel) pour optimiser les ressources, notamment pour les règles aléatoires.
+* **Séparation des préoccupations :** Chaque fichier possède une responsabilité unique. Par exemple, un fichier d'item ne gère pas l'affichage, il ne contient que ses effets.
 
 #### 3.8 Qualité
 * **(+++) Application de qualité : technique, stable, sans bug**.  
