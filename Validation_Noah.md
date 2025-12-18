@@ -120,7 +120,7 @@ _Expliquer votre usage de Git :_
 _Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
 
 * Le moteur de jeu:
-Le moteur de jeu et le moteur graphique permettent de réaliser des mini jeux bien plus complexes que ce qu'on a fait. Ca en plus avec plusieurs interfaces dynamique, rien n'est hard coded et tout est affiché en temps réel, ça m'a pris beaucoup de temps et j'en suis particulièrement fier.
+[Le moteur de jeu](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/game_manager/mini_game/mini_game.py) et [le moteur graphique](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/gui/widget/manager.py) permettent de réaliser des mini jeux bien plus complexes que ce qu'on a fait. Ca en plus avec plusieurs interfaces dynamique, rien n'est hard coded et tout est affiché en temps réel, ça m'a pris beaucoup de temps et j'en suis particulièrement fier.
 
 #### _Exemples supplémentaires possibles :_
 
