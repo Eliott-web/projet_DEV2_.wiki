@@ -57,7 +57,7 @@ J'ai utilisé des tuples pour stocker les tailles de hitbox dans la class [Hitbo
 
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
-Pour l'instant je n'ai pas utilisé.
+Je m'en suis servi dans la class [Plateau](https://github.com/Eliott-web/projet_DEV2_/blob/3c01b355a216e2c822728a3d317056d35d262185/main/plateau/plateau.py#L25) Afin d'éviter des problèmes de None et d'éléments inexistants.
 
 ### 7. Séance 2 — Avancé
 
