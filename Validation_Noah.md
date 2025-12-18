@@ -51,7 +51,7 @@ Toutes les classes rattaché au plateau, en est équipé. (Pion,Plateau,Path...)
 
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
-Pour l'instant, je n'ai pas utilisé mais c'est prévu pour les futures fonctions du projet (Menu principale, liste de Mini jeu...)
+J'ai utilisé des tuples pour stocker les tailles de hitbox dans la class [Hitbox](https://github.com/Eliott-web/projet_DEV2_/blob/015dc1a8be2f1c318381c9d09fb1458881af6ba5/main/game_manager/mini_game/entities/hitbox.py#L4)
 
 ### 6. Séance 2 — Exception
 
