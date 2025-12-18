@@ -58,7 +58,7 @@ J'ai utilisé des tuples pour stocker les tailles de hitbox dans la class [Hitbo
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
 Je m'en suis servi dans la class [Plateau](https://github.com/Eliott-web/projet_DEV2_/blob/3c01b355a216e2c822728a3d317056d35d262185/main/plateau/plateau.py#L25) Afin d'éviter des problèmes de None et d'éléments inexistants.
-
+F
 ### 7. Séance 2 — Avancé
 
 _Utilisation d’au moins trois fonctionnalités parmi :_
@@ -69,7 +69,9 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * générateurs (hors property)
 * décorateurs
 
-Je n'ai pas utilisé.
+* [Décorateur](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/plateau/path/path.py#L32)
+* [Expression régulière](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/plateau/path/path.py#L22C8-L22C58)
+* [Fontion lambda](https://github.com/Eliott-web/projet_DEV2_/blob/6ecbc29430dd8a7d74dd442429c9cbce81c8d3bb/main/plateau/path/path.py#L54)
 
 ## Valider le code produit
 
