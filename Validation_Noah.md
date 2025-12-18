@@ -37,7 +37,7 @@ Ajout de système dans le plateau, pour stocker un pion et des chemins, j'ai ég
 
 ### 3. Séance 1 — Base OO
 
-J'ai fait pleins de utils dans mon code, tout mes fichiers et les fichiers des autres membres du groupes. Ainsi que pleins de commentaires, afin de garder mes systèmes utilisables et lisibles pour tout le monde.
+J'ai fait pleins de [utils](https://github.com/Eliott-web/projet_DEV2_/blob/3c01b355a216e2c822728a3d317056d35d262185/main/plateau/plateau_utils.py) dans mon code, tout mes fichiers et les fichiers des autres membres du groupes. Ainsi que pleins de commentaires, afin de garder mes systèmes utilisables et lisibles pour tout le monde.
 
 ### 4. Séance 2 — @property
 
