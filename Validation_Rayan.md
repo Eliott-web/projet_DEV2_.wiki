@@ -31,7 +31,33 @@ J’ai fait le système de règles, leur stockage, la classe de base des règles
 
 _@property : utilisation des getters et setters._
 
-je n'ai pas eu besoin d'utiliser des getters et des setters
+Dans ce projet, j’ai utilisé le décorateur @property afin d’encapsuler l’accès aux listes de règles actives et disponibles (list_rules et list_available_rules).
+Cela permet de fournir une interface publique propre pour accéder à ces données, tout en gardant le contrôle sur leur modification.
+
+
+1. [getters(@property)](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/main/rules/rule_list.py#L12)
+```python
+# ---------- GETTERS ----------
+    @property
+    def list_rules(self):
+        return self._list_rules
+```
+
+Ce getter retourne la liste des règles actuellement actives.
+L’attribut réel (_list_rules) reste protégé, ce qui évite toute modification directe non contrôlée depuis l’extérieur.
+
+2. [setter](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/main/rules/rule_list.py#L21)
+```python
+  # ---------- SETTERS ----------
+    @list_rules.setter
+    def list_rules(self, value):
+        if isinstance(value, list):
+            self._list_rules = value
+
+```
+
+Dans ce setter, une vérification est effectuée afin de s’assurer que la valeur assignée est bien une liste.
+Cela empêche l’attribution de types incorrects (ex : None, int, str) et garantit la cohérence des données du programme.
 
 ### 5. Séance 2 — Containers
 
@@ -47,8 +73,34 @@ list_rules = []
 
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
-je n'ai pas utiliser d'exeption pour mon projet
+* [Exception1](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/main/rules/rule_list.py#L36)
 
+```python
+def add_rule(rule: Rule):
+    """Ajoute une règle à la liste active et la retire des règles disponibles"""
+    try:
+        if rule in manager.list_available_rules:
+            manager.list_available_rules.remove(rule)
+        manager.list_rules.append(rule)
+        rule.on_add()
+    except Exception as e:
+        print("Erreur lors de l'ajout de la règle :", e)
+```
+
+* [Exception2](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/main/rules/rule_list.py#L47)
+
+```python
+def remove_rule(rule: Rule):
+    """Retire une règle de la liste active et la remet dans les règles disponibles"""
+    try:
+        if rule in manager.list_rules:
+            manager.list_rules.remove(rule)
+            rule.on_remove()
+            if rule not in manager.list_available_rules:
+                manager.list_available_rules.append(rule)
+    except Exception as e:
+        print("Erreur lors de la suppression de la règle :", e)
+```
 
 ### 7. Séance 2 — Avancé
 
@@ -61,77 +113,90 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * décorateurs
 * → Ajouter trois liens GitHub correspondant.
 
-main/rules/rule_list.py
-[list_rules](https://github.com/Eliott-web/projet_DEV2_/commit/fffda5d27fc51f3ff086b7e6badea4596645eef4#diff-6cff4a1d27dc09a3bf69a42d671e4ee10479b9c32d750e276b4377e7568ac1a0)
+J’ai utilisé le décorateur @property pour encapsuler l’accès à la liste des règles actives (list_rules).
+Cela permet de lire la liste via un getter sans accéder directement à l’attribut interne, protégeant ainsi les données tout en respectant les principes de la programmation orientée objet.
+
+a.[Decorateur](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/main/rules/rule_list.py#L13)
 ```python
-
- if not list_rules:
-        raise Exception("Aucune règle chargée. Appelle load_rules() d'abord.")
-    return random.choice(list_rules)
-
-    if last_rule is None:
-        # Premier tirage → aucune contrainte
-        rule = random.choice(list_rules)
-        last_rule = rule.__class__
-        return rule
-
-    # On filtre par classe et non par instance
-    possible_rules = [r for r in list_rules if r.__class__ is not last_rule]
-
-    # S'il n'y a plus d'autre règle (cas 1 règle)
-    if not possible_rules:
-        possible_rules = list_rules
-
-    rule = random.choice(possible_rules)
-    last_rule = rule.__class__
-    return rule
+ @property
+    def list_rules(self):
+        return self._list_rules
+ 
 ```
+
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
 _Deux spécifications bien rédigées._
 _Deux tests unitaires pertinents._
-[test_turbo](https://github.com/Eliott-web/projet_DEV2_/commit/8ef7dce14f911b6b88d7f69343a59b54fcb2469c#diff-f5b0a23597258eab514fc6711c8dae8b0833aa47a7bb15cea48e55904f1f4ed4)
+
+
+Test : Règle du Dé Maudit ([de maudit](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/test_unitaire1.py#L9))
+
+Ce test valide le bon fonctionnement de la règle Dé Maudit, qui inverse l’effet du dé sur le déplacement du joueur. Lorsque la règle est active, le joueur recule au lieu d’avancer. Lorsque la règle est retirée, le dé retrouve son comportement normal
+
+PRE :
+
+- Le dé fonctionne normalement.
+
+- Le multiplicateur du dé est initialisé à 1, ce qui permet au joueur d’avancer lors d’un lancer.
+
+POST :
+
+- Après l’activation de la règle (on_add), le multiplicateur du dé passe à -1, ce qui inverse le déplacement du joueur (recul).
+
+- Après la suppression de la règle (on_remove), le multiplicateur revient à 1 et le dé fonctionne à nouveau normalement.
 ```python
+def test_de_maudit(self):
+        """
+        Spécifications :
+        PRE : Le dé fonctionne normalement et permet d’avancer.
+        POST : Après activation, chaque lancer fait reculer le joueur.
+               Après suppression, le dé redevient normal.
+        """
+        from main.rules.rules_def.de_maudit import de_mauidit
 
-from main.rules.rules_def.Turbo_tchikita import TurBo
-from main.plateau.die.die import lancer_de
+        rule = de_mauidit()
+        rule.on_add()
+        self.assertEqual(die.multiplicateur, -1)
 
-# Lancer de départ
-valeur_normale = lancer_de()
-print("Valeur du dé normale :", valeur_normale)
+        rule.on_remove()
+        self.assertEqual(die.multiplicateur, 1)
 
-# Crée l'instance de Turbo
-regle = TurBo()
-
-# Active la règle (multiplie par 2)
-valeur_turbo = regle.on_add()
-print("Valeur du dé avec Turbo :", valeur_turbo)
-
-# Désactive la règle (divise par 2)
-valeur_apres_removal = regle.on_remove()
-print("Valeur du dé après désactivation :", valeur_apres_removal)
 ```
-test_scoreX2 :
-[test_scoreX2](https://github.com/Eliott-web/projet_DEV2_/commit/8ef7dce14f911b6b88d7f69343a59b54fcb2469c#diff-c84c6dbecefcd4105fd9e208823bf99248410b62cc916c8ec1dd967b2e23328cR1-R7)
+Test : Règle Malus Dé ([Malus de](https://github.com/Eliott-web/projet_DEV2_/blob/b6c5f3158467397555c0f6a170b570c84db1d1d5/test_unitaire1.py#L26))
 
-``` python
-from main.score.score import Score
-from main.rules.rules_def.scorex2 import score2x # adapte le chemin selon ton projet
+Ce test vérifie la règle Malus Dé, qui empêche temporairement le joueur d’avancer en annulant complètement l’effet du dé. Une fois la règle supprimée, le joueur peut à nouveau se déplacer normalement.
 
-# Valeur de départ
-Score.baseAddPoints = 10
-print("Avant la règle :", Score.baseAddPoints)
+PRE :
 
-# Crée l'instance de Score2x
-regle = score2x()
+- Le joueur peut avancer normalement grâce au dé.
 
-# Exécute la règle
-regle.on_add()
+- Le multiplicateur du dé est initialisé à 1.
 
-# Vérifie que le score a bien été doublé
-print("Après exécution de Score x2 :", Score.baseAddPoints)
+POST :
+
+- Après l’activation de la règle (on_add), le multiplicateur du dé est mis à 0, ce qui empêche tout déplacement du joueur.
+
+- Après la suppression de la règle (on_remove), le multiplicateur est rétabli à 1, permettant au joueur d’avancer de nouveau.
+
+```python
+ def test_malus_de(self):
+        """
+        Spécifications :
+        PRE : Le joueur peut avancer avec le dé.
+        POST : Après activation, le joueur n’avance plus.
+               Après suppression, le joueur peut à nouveau avancer.
+        """
+        from main.rules.rules_def.malus_de import MalusDe
+
+        rule = MalusDe()
+        rule.on_add()
+        self.assertEqual(die.multiplicateur, 0)
+
+        rule.on_remove()
+        self.assertEqual(die.multiplicateur, 1)
 ```
 ***
 
