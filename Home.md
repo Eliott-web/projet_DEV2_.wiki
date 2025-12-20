@@ -60,7 +60,9 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 #### 2.1 Diagrammes de classes
 
-(++) Les diagrammes UML sont corrects et répondent au besoin.
+Pour assurer la modularité et la maintenabilité de notre jeu, nous avons conçu l'architecture suivante. Ce diagramme de classes UML détaille l'interaction entre les systèmes de rendu (GUI), la logique des entités (Mob, Pion) et la gestion des contrôles utilisateurs, offrant ainsi une vision globale de la structure du projet.
+
+<img width="1164" height="720" alt="image" src="https://github.com/user-attachments/assets/915a2510-3cab-49c0-86e8-6030d4979388" />
 
 #### 2.2 EPIC / User stories
 * **(+) L’application est découpée en EPIC et User Stories**.  
