@@ -19,7 +19,14 @@ J’ai principalement rédigé la partie concernant les règles du jeu, notammen
 _À quelles parties du diagramme de classes avez-vous collaboré ?_
 _(Contenu et qualité suffisants.)_
 
-J’ai fait le système de règles, leur stockage, la classe de base des règles, ainsi que la gestion de l’ajout et de la suppression des règles pendant le jeu.
+J'ai modélisés le diagrammes de classe pour les composants suivants :
+
+- le système de règles
+- le stockage des règles 
+- la classe de base des règles
+- la gestion de l’ajout et de la suppression des règles pendant le jeu.
+
+[UML](https://github.com/Eliott-web/projet_DEV2_/wiki#-2-concevoir-et-mod%C3%A9liser-une-solution-sur-base-dun-cahier-des-charges)
 ***
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
