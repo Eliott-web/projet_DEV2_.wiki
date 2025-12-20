@@ -180,11 +180,11 @@ def lancer_de(multiplicateur=1):
 
 
 ### 10. Séance 3 — Git
-J'ai utilisé Git non seulement pour la gestion du code, mais aussi comme outil d'organisation et de documentation.
-* **Gestion des commits en qualité :** J'ai effectué **32 commits**. J'ai privilégié l'intégration de **blocs de code complets et fonctionnels** à chaque commit, assurant ainsi que le dépôt principal restait stable et exempt d'erreur d'intégration.
-* **Documentation via Git :** J'ai géré la documentation en créant l'ensemble des pages du **Wiki** (conception individuelle et collective) et en exploitant la fonctionnalité du Wiki rattachée au dépot.
-* **Archivage de Version :** J'ai créé le dossier ```copy``` pour que l'on puisse stocker des versions du code, facilitant le retour arrière.
-* **Workflow :** Le travail a été mené en intégrant directement les fonctionnalités stables à la branche ```main```.
+J'ai utilisé Git non seulement pour la gestion du code, mais aussi comme outil d'organisation et de documentation.  
+* **Format des noms de commits :** J'ai adopté un format de nommage **explicite et thématique** en français. Chaque message de commit décrit précisément l'action effectuée (ex: ```Ajout de la classe Score et de sa validation```, ```Correction du bug de collision dans le mini-jeu garage```). Cela permet de suivre l'historique des modifications de manière claire.
+* **Volume de travail :** J'ai effectué **32 commits** tout au long du projet. J'ai privilégié l'intégration de **blocs de code complets et fonctionnels** à chaque commit, assurant ainsi que le dépôt principal restait stable.
+* **Workflow et Branches :** Le travail a été mené principalement sur la branche ```main``` pour ce projet, en intégrant directement les fonctionnalités stables. Pour sécuriser nos avancées, j'ai géré l'archivage via un dossier ```copy``` pour stocker les versions clés avant des modifications majeures.
+* **Documentation via Git :** J'ai géré l'intégralité de la documentation via l'outil **Wiki** rattaché au dépôt, centralisant ainsi le cahier des charges et les validations individuelles.
 
 ***
 
