@@ -94,14 +94,14 @@ def on_press(self, key):
 ### 7. Séance 2 — Avancé
 J'ai utilisé plusieurs fonctionnalités avancées en python.
 
-a. **Décorateurs** (```@joueur.setter```)  
+a. **Décorateurs** (```@points.setter```)  
 
-_Déjà mentionné en section 4._ J'utilise le décorateur pour associer une logique de validation (via ```verifier_nom```) à l'affectation de l'attribut.
+J'utilise le décorateur pour associer une logique de validation (via ```verifier_points```) à l'affectation de l'attribut.
 
 ```python
-@joueur.setter
-    def joueur(self, nouveau_nom):
-        self._joueur = verifier_nom(nouveau_nom)
+@points.setter
+    def points(self, valeur):
+        self._points = verifier_points(valeur)
 ```
 b. **Fonction avec module standard** (```random```)  
 
