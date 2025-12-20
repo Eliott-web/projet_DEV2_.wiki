@@ -124,24 +124,43 @@ J'ai développé une fonction de validation (```verifier_nom```) dans un module 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-J'ai utilisé le fichier ```test.py``` pour vérifier mes fonctionnalités que j'avais développées.  
+J'ai mis en place une suite de tests automatisés avec le module unittest pour garantir la robustesse des mécaniques critiques. Chaque test est accompagné de ses préconditions (PRE) et postconditions (POST).  
 
-Le fichier de test contient :
+* **Test 1 : Validation du Score (```score.py```)**.
+  * **Description :** Vérifie que le système refuse les scores négatifs via une exception personnalisée.
+  * **PRE :** Reçoit une valeur numérique.
+  * **POST :** Lève ```InvalidScoreError``` si la valeur est < 0.  
 
-* **Test du score :** Vérification de l'instanciation de l'objet ```Score```.
 ```python
-joueur1 = Score("Eliott")
-```
+def verifier_points(valeur):
+    """
+    Spécifications :
+    PRE : valeur doit être un nombre (int ou float).
+    POST : Retourne la valeur si >= 0, sinon lève InvalidScoreError.
+    """
+    if valeur < 0:
+        raise InvalidScoreError(f"Score invalide : {valeur}")
+    return valeur
+```  
 
-* **Test du mini-jeu :** Vérification du lancement et de l'affichage du mini-jeu de la voiture.
+
+* **Test 2 : Mécanique du Dé (```die.py```)**.
+  * **Description :** Vérifie que le lancer de dé reste dans l'intervalle [1, 3].
+  * **PRE :** Multiplicateur entier (par défaut 1).
+  * **POST :** Résultat entre 1 et 3 inclus.  
+
 ```python
-car = MiniGameGarage()
-print(car)
+def lancer_de(multiplicateur=1):
+    """
+    Spécifications :
+    PRE : multiplicateur est un entier positif.
+    POST : Retourne un entier entre 1 et 3 multiplié par le multiplicateur.
+    """
+    return random.randint(1, 3) * multiplicateur
+```  
 
-car.start()
-```
 
-Lien du fichier test : [test.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/copy/main%20avant%20console/test.py)
+**Lien vers le fichier de test : [test_unitaire.py](https://github.com/Eliott-web/projet_DEV2_/blob/main/test_unitaire.py)**
 
 ***
 
