@@ -188,4 +188,4 @@ J'ai utilisé Git non seulement pour la gestion du code, mais aussi comme outil 
 
 ***
 
-_Dernière mise à jour : [17-12-25]_
+_Dernière mise à jour : [20-12-25]_
