@@ -294,4 +294,4 @@ J’ai développé le système de règles du jeu de plateau, centralisant toutes
 
 ***
 
-_Dernière mise à jour : 16/12/2025
+_Dernière mise à jour : 20/12/2025
