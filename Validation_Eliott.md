@@ -30,7 +30,9 @@ J'ai modélisés le diagrammes de classe pour les composants suivants :
 * Le système de dés(```die```).
 * Le système de score.
 * Le mini-jeu parking.
-* Une partie des contrôles utilisateurs.
+* Une partie des contrôles utilisateurs.  
+
+voir : [UML](https://github.com/Eliott-web/projet_DEV2_/wiki#-2-concevoir-et-mod%C3%A9liser-une-solution-sur-base-dun-cahier-des-charges)
 
 ***
 
