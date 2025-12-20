@@ -62,7 +62,7 @@ Veuillez consulter les pages Wiki individuelles pour le détail des contribution
 
 Pour assurer la modularité et la maintenabilité de notre jeu, nous avons conçu l'architecture suivante. Ce diagramme de classes UML détaille l'interaction entre les systèmes de rendu (GUI), la logique des entités (Mob, Pion) et la gestion des contrôles utilisateurs, offrant ainsi une vision globale de la structure du projet.
 
-<img width="1164" height="720" alt="image" src="https://github.com/user-attachments/assets/915a2510-3cab-49c0-86e8-6030d4979388" />
+<img width="1359" height="742" alt="image" src="https://github.com/user-attachments/assets/42afff00-304e-4ffa-a184-898e0972ed4a" />
 
 #### 2.2 EPIC / User stories
 * **(+) L’application est découpée en EPIC et User Stories**.  
