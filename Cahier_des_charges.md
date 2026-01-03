@@ -156,4 +156,4 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
 
 🖼️ Représentation de l'Objectif Visuel : 
 
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/fc668407-388a-4ab4-a976-37ba5e49ef58" />
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/fc668407-388a-4ab4-a976-37ba5e49ef58" />
