@@ -150,5 +150,6 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
   * Documentation : tutoriels Pygame et documents de conception du jeu.
 
 ## 10. Annexes
+### UML
 
-_Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile._
+<img width="1359" height="742" alt="image" src="https://github.com/user-attachments/assets/d7c698bf-161c-4f55-bbaf-9b9ecd2df28b" />
