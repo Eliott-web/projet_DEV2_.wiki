@@ -73,12 +73,81 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
 
 ## 8. Critères de validation / acceptation
 
-_Préciser les critères permettant de juger le projet terminé et conforme._
-_Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins._
+### Fonctionnement global du jeu :
+
+  * Le joueur peut lancer le dé et avancer sur le plateau.
+
+  * Les cases spéciales (mini-jeux, magasin, ajout ou suppression de règles) fonctionnent correctement.
+
+### Mini-jeux :
+
+  * Chaque mini-jeu se lance automatiquement après un lancer de dé lorsque c’est prévu.
+
+  * La durée et les effets des mini-jeux s’adaptent correctement aux règles temporaires ou aléatoires (bonus, malus ou limitation de temps) et disparaissent correctement après le mini-jeu suivant si nécessaire.
+
+  * Les scores ou conséquences des mini-jeux sont correctement appliqués (gain ou perte de points/temps) selon les règles en vigueur.
+
+### Règles et effets :
+
+  * Les règles additionnelles sont appliquées ou supprimées correctement après chaque tour.
+
+  * Les bonus et malus (ex. : x2 pour le lancer de dé, recul, mini-jeu en temps réduit) fonctionnent comme prévu et disparaissent au bon moment si elles sont temporaires.
+
+### Magasin et inventaire :
+
+  * Le joueur peut accéder au magasin et acheter des items.
+
+  * Les items ont les effets corrects sur les lancers de dé ou les mini-jeux.
+
+  * L’inventaire se met à jour correctement après chaque achat ou utilisation d’item.
+
+### Score et vie :
+
+  * Les points et la vie sont correctement comptabilisés tout au long du jeu.
+
+  * Le jeu se termine si la vie tombe à zéro ou si une condition de fin de jeu est atteinte.
+
+### Interface et lisibilité :
+
+  * Les informations affichées (points, vie, inventaire, règles actuelles) sont claires pour le joueur.
+
+  * Les messages d’action et de résultat sont compréhensibles.
+
+### Stabilité et absence d’erreurs :
+
+  * Le jeu ne plante pas pendant les lancers de dé, les mini-jeux ou les achats.
+
+  * Les erreurs ou exceptions sont gérées (ex. : inventaire vide, achat impossible).
+
+
 
 ## 9. Ressources et responsabilités
 
-_Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.)._
+### Équipe et responsabilités :
+
+  * Noah : création du plateau, développement des mini-jeux et de l’interface graphique.
+
+  * Eliott : gestion du score, contrôle des déplacements avec ZQSD, gestion du dé et application des règles.
+
+  * Rayan : définition et application des règles du jeu, gestion de l’inventaire des règles. Exemple de règles : mini-jeu “hard” (temps réduit), score x2 (points gagnés ou perdus multipliés).
+
+  * Emilien : implémentation du magasin, des objets et gestion de l’inventaire du joueur.
+
+### Outils utilisés :
+
+  * Python : langage de programmation principal.
+
+  * Pygame : pour l’interface graphique et la gestion des événements (clavier, clics, affichage).
+
+  * Logiciels de code : Visual Studio Code et PyCharm.
+
+### Ressources disponibles :
+
+  * Temps : environ 6 à 7 semaines de travail effectif sur le projet, réparties sur 2 mois.
+
+  * Matériel : ordinateurs avec Pygame installé, images pour les cases, objets et mini-jeux.
+
+  * Documentation : tutoriels Pygame et documents de conception du jeu.
 
 ## 10. Annexes
 
