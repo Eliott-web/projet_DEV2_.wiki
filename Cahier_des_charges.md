@@ -150,6 +150,10 @@ L'objectif est d'offrir une expérience utilisateur **farfelue et imprévisible*
   * Documentation : tutoriels Pygame et documents de conception du jeu.
 
 ## 10. Annexes
-### UML
+### UML : 
 
-<img width="1359" height="742" alt="image" src="https://github.com/user-attachments/assets/d7c698bf-161c-4f55-bbaf-9b9ecd2df28b" />
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/d7c698bf-161c-4f55-bbaf-9b9ecd2df28b" />
+
+🖼️ Représentation de l'Objectif Visuel : 
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/fc668407-388a-4ab4-a976-37ba5e49ef58" />
